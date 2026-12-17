@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuite id="1" name="">
+	<node_order></node_order>
+	<details>Generic Blueprint for SDAN</details>
+	<testsuite id="1" name="tmcs_grouptest">
+		<node_order>1</node_order>
+		<details>bats test suite</details>
+		<testcase internalid="tcms-Setup-1" name="grouptest_setup">
+			<node_order>1000</node_order>
+			<externalid>1</externalid>
+			<fullexternalid>tcms-Setup-1</fullexternalid>
+			<version>1</version>
+			<summary>Setup for tcms group test</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Setup for tcms group test</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>RobotFile</name>
+					<value>https://gitlabe2.ext.net.nokia.com/zhengwj/barclay_test/-/raw/main/grouptest_setup.robot</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="tcms-Teardown-1" name="grouptest_teardown">
+			<node_order>1000</node_order>
+			<externalid>4</externalid>
+			<fullexternalid>tcms-Teardown-1</fullexternalid>
+			<version>1</version>
+			<summary>Teardown for tcms group test</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Teardown for tcms group test</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>RobotFile</name>
+					<value>https://gitlabe2.ext.net.nokia.com/zhengwj/barclay_test/-/raw/main/grouptest_teardown.robot</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="tcms-tc-1" name="grouptest_testcase1">
+			<node_order>1000</node_order>
+			<externalid>2</externalid>
+			<fullexternalid>tcms-tc-1</fullexternalid>
+			<version>1</version>
+			<summary>tcms group test case 1</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Run tcms group test case 1</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>RobotFile</name>
+					<value>https://gitlabe2.ext.net.nokia.com/zhengwj/barclay_test/-/raw/main/grouptest_testcase1.robot</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="tcms-tc-2" name="grouptest_testcase2">
+			<node_order>1000</node_order>
+			<externalid>3</externalid>
+			<fullexternalid>tcms-tc-2</fullexternalid>
+			<version>1</version>
+			<summary>tcms group test case 2</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Run tcms group test case 2</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>RobotFile</name>
+					<value>https://gitlabe2.ext.net.nokia.com/zhengwj/barclay_test/-/raw/main/grouptest_testcase2.robot</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+	</testsuite>
+</testsuite>

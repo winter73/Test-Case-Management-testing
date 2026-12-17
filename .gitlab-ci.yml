@@ -1,0 +1,171 @@
+
+stages:  
+  - lint   
+  - e2etest
+
+variables:  
+  ROBOT_OUTPUT_DIR: output  
+  ROBOT_LOG_DIR: logs  
+  ROBOT_REPORT_DIR: reports  
+  http_proxy: http://10.158.100.2:8080
+  https_proxy: http://10.158.100.2:8080
+  HTTP_PROXY: http://10.158.100.2:8080
+  HTTPS_PROXY: http://10.158.100.2:8080
+
+before_script:  
+  # Install dependencies using a Python image  
+  - apt-get update && apt-get install -y python3-pip  # Ensure pip is installed  
+  - pip install --upgrade pip 
+
+robot_lint:  
+  stage: lint  
+  image: python:3.11  # Use Python image with pip  
+  script:  
+    - pip install robotframework   # Install Robot Framework and Robocop  
+    - pip install typing-extensions  
+    - pip install robotframework-robocop  # Install Robot Framework and Robocop  
+    - robocop --version
+    # Run Robocop on the tests directory  , 
+    - robocop check --reports json_report --configure json_report.output_path=results/robocop_code_quality.json || true
+    # failed if there are erros
+    - robocop check  --threshold E
+  # only:  
+  #   - branches 
+  artifacts:
+    when: always
+    paths:
+      - "results/*"
+  rules:
+    - if: '$RUN_E2E_ONLY == "true"'
+      when: never          # do NOT run lint in the e2e‑only schedule
+    - if: '$CI_COMMIT_BRANCH'   # any branch push / MR pipeline
+      when: on_success
+    - when: never          # fallback – do not create the job in other cases
+
+e2etests:
+  image: $DOCKER_REGISTRY_MIRROR/python:3.11
+  stage: e2etest
+  timeout: 30h
+  variables:
+    http_proxy: http://10.158.100.2:8080
+    https_proxy: http://10.158.100.2:8080
+    HTTP_PROXY: http://10.158.100.2:8080
+    HTTPS_PROXY: http://10.158.100.2:8080
+    ROBOT_OPTIONS: "--loglevel DEBUG --outputdir robot"
+    EMAIL_TO: "barclay.zheng@nokia.com"
+  tags:
+    - e2e-tcms
+  rules:
+    - if: '$RUN_E2E_ONLY == "true"'    # only run in the e2e‑only schedule
+      when: on_success
+    - if: '$CI_COMMIT_TAG =~ /^v\d+\.\d+\.\d+$/'
+      when: on_success
+    - when: never
+  before_script:
+    # Install Robot Framework and Selenium
+    - pwd;ls -al
+    - pip install --upgrade pip
+    # - pip install robotframework==6.1.1 selenium==4.9.0 robotframework-seleniumlibrary==6.1.0 aiohttp==3.9.3 requests==2.31.0 pyyaml==6.0.1
+    - pip install -r requirements.txt
+    - pip install nta-base --extra-index-url https://artifactory-espoo2.int.net.nokia.com/artifactory/api/pypi/ni-nta-pypi-local/simple
+    - unset HTTP_PROXY HTTPS_PROXY http_proxy https_proxy
+  script:
+    # Create unified output directories (clear hierarchy)
+    - mkdir -p robot_outputs robot_reports robot_logs overall
+    - set +e  # Do not abort the entire process if a single test suite fails
+
+    # Step 1: Execute each Robot file and generate independent outputs/logs/reports
+    - |
+      # Initialize statistics file
+      echo "=== Individual Suite Execution Status ===" > overall/suite_status.txt
+      total_suites=0
+      passed_suites=0
+      failed_suites=0
+
+      while read testfile; do
+        # Extract suite name (remove path and suffix, e.g., PORTAL-COMP-4)
+        suite=$(basename "$testfile" .robot)
+        total_suites=$((total_suites + 1))
+        echo "====================================="
+        echo "Running test suite: $suite"
+        echo "====================================="
+
+        # Execute single Robot file with unique suite name and specified output paths
+        robot \
+          --name "$suite" \
+          --output robot_outputs/${suite}.xml \
+          --log robot_logs/${suite}.log.html \
+          --report robot_reports/${suite}.report.html \
+          "$testfile"
+
+        # Record execution status of current suite ($? = exit code of last command)
+        if [ $? -eq 0 ]; then
+          echo "$suite: PASSED" >> overall/suite_status.txt
+          passed_suites=$((passed_suites + 1))
+        else
+          echo "$suite: FAILED" >> overall/suite_status.txt
+          failed_suites=$((failed_suites + 1))
+        fi
+      done < $TESTLIST
+
+      # Step 2: Merge all XML outputs with rebot to generate overall report (suite-level stats)
+      echo "====================================="
+      echo "Generating overall test report..."
+      echo "====================================="
+      # Collect XML files into array
+      pwd
+      ls -l 
+      echo "###ls -l robot/robot_outputs..."
+      ls -l robot/robot_outputs
+      echo "###ls -l robot_outputs..."
+      ls -l robot_outputs
+      mapfile -t XML_FILES < <(find robot/robot_outputs -type f -name "*.xml")
+      # Debug output
+      echo "Found XML files:"
+      printf ' - %s\n' "${XML_FILES[@]}"
+      # Safety check
+      if [ ${#XML_FILES[@]} -eq 0 ]; then
+        echo "ERROR: No Robot XML files found in robot_outputs"
+      fi
+      # Run rebot with array expansion
+      rebot \
+        --name "E2E_Overall_Test_Report" \
+        --suitestatlevel 1 \
+        --output robot/overall/overall.xml \
+        --report robot/overall/overall_report.html \
+        --log robot/overall/overall_log.html \
+        "${XML_FILES[@]}"
+
+      # Step 3: Generate overall statistical summary
+      echo -e "\n=== Overall Statistics Summary ===" >> overall/suite_status.txt
+      echo "Total suites executed: $total_suites" >> overall/suite_status.txt
+      echo "Passed suites: $passed_suites" >> overall/suite_status.txt
+      echo "Failed suites: $failed_suites" >> overall/suite_status.txt
+      echo -e "\nOverall Test Statistics:"
+      cat overall/suite_status.txt
+      # Step 4: Send email notification with summary
+      # echo "Sending email notification..."
+      # mail -s "E2E Test Summary (Failed: $failed_suites)" "$EMAIL_TO" < overall/suite_status.txt
+      # cat overall/suite_status.txt >> $CI_JOB_SUMMARY
+      BODY=$(sed ':a;N;$!ba;s/\n/\\n/g' overall/suite_status.txt)
+      curl --request POST \
+        --header "PRIVATE-TOKEN: $repo_token" \
+        --header "Content-Type: application/json" \
+        --data "{\"body\": \"<pre>${BODY}</pre>\"}" \
+        "$CI_API_V4_URL/projects/$CI_PROJECT_ID/pipelines/$CI_PIPELINE_ID/comments"
+
+      # === Fail pipeline if any suite failed ===
+      if [ $failed_suites -gt 0 ]; then
+        exit 1
+      else
+        exit 0
+      fi
+  artifacts:
+    when: always  # Collect artifacts regardless of job success/failure
+    paths:
+      - robot/robot_outputs/  # Individual suite XML outputs
+      - robot/robot_reports/  # Individual suite HTML reports
+      - robot/robot_logs/     # Individual suite HTML logs
+      - robot/overall/        # Overall merged report + statistics
+      - robot/*
+

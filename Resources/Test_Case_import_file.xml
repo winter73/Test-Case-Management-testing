@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<testcases>
+<testcase internalid="69" name="Test case TL 8">
+	<node_order><![CDATA[1002]]></node_order>
+	<externalid><![CDATA[8]]></externalid>
+	<fullexternalid><![CDATA[TL1-8]]></fullexternalid>
+	<version><![CDATA[1]]></version>
+	<summary><![CDATA[<p>Test case TL 8Test case TL 8Test case TL 8Test case TL 8Test case TL 8Test case TL 8Test case TL 8Test case TL 8</p>
+
+<p>Test case TL 8Test case TL 8Test case TL 8Test case TL 8</p>
+
+<p>Test case TL 8Test case TL 8Test case TL 8Test case TL 8Test case TL 8</p>
+
+<p>Test case TL 8Test case TL 8Test case TL 8Test case TL 8Test case TL 8</p>
+]]></summary>
+	<preconditions><![CDATA[<p>Test case TL 8 preconditions</p>
+]]></preconditions>
+	<execution_type><![CDATA[2]]></execution_type>
+	<importance><![CDATA[1]]></importance>
+	<estimated_exec_duration>1.00</estimated_exec_duration>
+	<status>1</status>
+	<is_open>1</is_open>
+	<active>1</active>
+<steps>
+<step>
+	<step_number><![CDATA[1]]></step_number>
+	<actions><![CDATA[<p>step 1</p>
+]]></actions>
+	<expectedresults><![CDATA[<p>result 1</p>
+]]></expectedresults>
+	<execution_type><![CDATA[2]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[2]]></step_number>
+	<actions><![CDATA[<p>step 2</p>
+]]></actions>
+	<expectedresults><![CDATA[<p>result 2</p>
+]]></expectedresults>
+	<execution_type><![CDATA[2]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[3]]></step_number>
+	<actions><![CDATA[<p>step 3</p>
+]]></actions>
+	<expectedresults><![CDATA[<p>result 3</p>
+]]></expectedresults>
+	<execution_type><![CDATA[2]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[4]]></step_number>
+	<actions><![CDATA[]]></actions>
+	<expectedresults><![CDATA[]]></expectedresults>
+	<execution_type><![CDATA[2]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[5]]></step_number>
+	<actions><![CDATA[<p>step 4</p>
+]]></actions>
+	<expectedresults><![CDATA[]]></expectedresults>
+	<execution_type><![CDATA[2]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[6]]></step_number>
+	<actions><![CDATA[]]></actions>
+	<expectedresults><![CDATA[<p>result 5</p>
+]]></expectedresults>
+	<execution_type><![CDATA[2]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[7]]></step_number>
+	<actions><![CDATA[<p>step 6</p>
+]]></actions>
+	<expectedresults><![CDATA[<p>result 6</p>
+]]></expectedresults>
+	<execution_type><![CDATA[2]]></execution_type>
+</step>
+</steps>
+<keywords><keyword name="kw_a"><notes><![CDATA[
+kw_akw_akw_a
+]]></notes></keyword>
+</keywords><custom_fields>
+			<custom_field>
+			<name><![CDATA[Complexity]]></name>
+			<value><![CDATA[low]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[StdTcId]]></name>
+			<value><![CDATA[TL1-3]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[RobotFile]]></name>
+			<value><![CDATA[https://gitlabe2.ext.net.nokia.com/SROS/sats-tests/-/blob/master/tests/SATS-1%20CPU%20Utilization/sats_1_cpu_utilization.robot]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[cbx]]></name>
+			<value><![CDATA[]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[inputcfield]]></name>
+			<value><![CDATA[aa]]></value>
+			</custom_field>
+		</custom_fields>
+</testcase>
+</testcases>

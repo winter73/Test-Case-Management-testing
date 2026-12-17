@@ -1,0 +1,62 @@
+_id: 67e3740e96616c5512e26f42
+elements:
+- _id: 67e3740e96616c5512e26f43
+  credentials: null
+  metadata: {}
+  name: Test Bench Element
+  notes: ''
+  product:
+    _id: 65bf5d1d3c22f43e14c179de
+    domain:
+    - Optical Networks
+    name: 1830 PSD
+    notes: null
+    type:
+      _id: 65b769cec34119fc20d125a6
+      name: NODE
+    vendor:
+      _id: 6572f1c67c2d49b4c2041ccf
+      name: Nokia
+  release:
+    _id: 67bd71759e08cabfe12e8722
+    build: '5'
+    notes: ''
+    product: 65bf5d1d3c22f43e14c179de
+    version: 2.2.2
+  test_bench:
+    _id: 67e3740e96616c5512e26f42
+    name: Sample Test Bench
+    project: _pro_2025-03-26_11-09-17
+- _id: 67e3740e96616c5512e26f44
+  credentials: null
+  metadata: {}
+  name: Test Bench Element_2
+  notes: ''
+  product:
+    _id: 65bf5d1d3c22f43e14c179e0
+    domain:
+    - Optical Networks
+    name: 1830 PSI-L
+    notes: null
+    type:
+      _id: 65b769cec34119fc20d125a6
+      name: NODE
+    vendor:
+      _id: 6572f1c67c2d49b4c2041ccf
+      name: Nokia
+  release:
+    _id: 665d35dbd702b1a14258efb6
+    build: '1.0'
+    notes: ''
+    product: 65bf5d1d3c22f43e14c179e0
+    version: '4.0'
+  test_bench:
+    _id: 67e3740e96616c5512e26f42
+    name: Sample Test Bench
+    project: _pro_2025-03-26_11-09-17
+has_master_key: true
+master_key: WoN1HwDg5soLLV6LxE8tzBDow-F3UkMmdyWZHx45zcVBc0S_wjGF0QVBj-HTCEIY_qe9xkzraib669zWua3J-w==
+metadata: {}
+name: Sample Test Bench
+notes: ''
+project: _pro_2025-03-26_11-09-17

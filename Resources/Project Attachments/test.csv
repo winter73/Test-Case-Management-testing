@@ -1,0 +1,4 @@
+﻿BSC,Latitude_Sector,Longitude_Sector,CoverageType,SiteID,Azimuth,HorizBeamwidth,Technology,LAC,eNodeBID,gNodeBID,RF_Solution,Market,mcc,mnc,deployment_type,Cell_ID
+5GSA,36.1386299,120.4560551,Indoor,5G01,0,360,5G,,,4022,micro,Singtel,525,1,suburban,1
+4GLTE,36.1386299,120.4560551,Indoor,4G01,90,360,4G,,4,,micro,Singtel,525,1,suburban,2
+4GTDD,36.1386298,120.456055,Indoor,4G02,180,360,4G,,112678,,micro,Singtel,525,1,suburban,33

@@ -1,0 +1,41 @@
+testsession: Test Session 3
+manifest_id: 4d301f0c-6288-439d-8004-09eaaba1438e
+project: _project_1234
+prefix: _PRO1
+testplan: Test Plan
+testplan_id: 67ebaacbfc6122036ec71294
+execution_type: Customer PostSales
+execution_reason: NTA Core & Domain
+execution_purpose: Regression Testing
+testbench: null
+author: nta-runner@nokia.com
+created: '2025-04-14T09:27:07.657389'
+notes: Linux/Python 3.10.12 (main, Feb  4 2025, 14:57:36) [GCC 11.4.0]
+metrics:
+  duration: 0.0
+  total_passed: 1
+  total_failed: 0
+  total_skipped: 0
+  total_notrun: 0
+results:
+- created: '2025-04-14T09:27:07.744421'
+  tcid: _PRO1-1
+  version: 1
+  result: PASS
+  results_dir: /home/nta-runner/nta2/results/4d301f0c-6288-439d-8004-09eaaba1438e/test_session_3_2025-04-14_09-27-07-657389/_PRO1-1/run001_default
+  notes: ''
+  metrics:
+    duration: 0.0
+    total_passed: 1
+    total_failed: 0
+    total_skipped: 0
+    total_notrun: 0
+  steps:
+  - step_number: 1
+    step_name: Compare 2 Similar Text (True)
+    result: PASS
+    duration: 0.0
+    notes: ''
+    logs: []
+  uploaded: true
+  testrun: default

@@ -1,0 +1,866 @@
+loginPage:
+  loginWithUsername: id=nsp-show-form-btn
+  userName: id=username
+  password: id=password
+  signInButton: id=kc-login
+  loginWithUserPasswdButton: id=nsp-show-form-btn
+
+myProjectsPage:
+  newProjectButton: xpath=//div[@data-component-id='nokia-react-components-labeledchipdropdown']
+  addProjectButton: xpath=//div[contains(normalize-space(.), 'Create a new project')]
+  requestProjectButton: xpath=//div[@data-component-id="nokia-react-components-labeledchipdropdown-chipdropdown-item0"]
+  createNewProjectButton: xpath=//div[contains(@class, 'MenuItem__DefaultLabel')][normalize-space()='Create a new project']  
+  myProjectRequestsButton: id=myProjectRequestsButton
+  projectRequestsButton: id=projectRequestsButton
+  projectList: id=myProjectsTable
+  searchBar: xpath=(//input[@type='text' and @data-component-id='nokia-table-text-floating-filter-inputactions-input'])[2]
+  projectOwner: id=projectOwner
+  project1: id=Project test 1
+  myProjectPageButton: id=myProjectPageButton
+  profileInfo: xpath=(//div[@class='grid dashboard']//div)[1]
+  selectedProject: xpath=//div[contains(@class, 'project-name')]/h5[@class='fw-normal break-words']
+  myProjectDashboard: xpath=//div[@class='grid dashboard']
+  getProjectName: xpath=(//tr[td/span[text()='Project']]/td/span)[2]
+  # importProjectButton: id=importProjectButton
+  importProjectButton: xpath=//div[contains(@class, 'MenuItem__DefaultLabel')][normalize-space()='Import a project']
+  XiconOnRequestProj: xpath=(//button[@data-component-id="nokia-react-components-iconbutton"])[1]
+  requestProjectDialog: xpath=//div[@data-component-id="nokia-react-components-dialogcontent"]
+  dismissNotificationButton: xpath=//button[@id='dismiss-all-notification']
+  clearInputSearchBtn: xpath=//button[.//svg[contains(@class, "Close__NSPSvgIcon")]]
+
+achivedProjectPage:
+  prefixFilter: xpath=(//input[@type='text' and @data-component-id='nokia-table-text-floating-filter-inputactions-input'])[1]
+  projectFilter: xpath=(//input[@type='text' and @data-component-id='nokia-table-text-floating-filter-inputactions-input'])[2]
+  setActive: xpath=(//button[@data-component-id="nokia-react-components-iconbutton"])[1]
+  
+testCasesPage:
+  rootPlusButton: id=Project test 1_addButton
+  suitNameTextField: id=suiteName
+  addSuiteButton: id=addSuiteButton
+  addTestSuiteButton: id=addTestSuite
+  rootProject: id=Project test 1
+  testPlusButton: id=TC 07_addButton
+  confirmTestSuiteDelete: id=confirmDeleteTestSuit
+  addButton: xpath=//button[@id='createTestCaseBtn' and @type='button']
+
+  addTestCase: id=createTestCaseButton
+  burgerMenuTestCase: id=burgerMenuTestCase
+  deleteTestCase: id=deleteTestCase
+  deleteTestCaseButton: xpath=//div[contains(@data-component-id, "nokia-react-components-buttonrow")]/div[2]/button[2]
+
+allProjectsPage:
+  allProjectsTable: id=allProjectsTable
+  allProjectsTable2: xpath=//div[@class="ag-center-cols-container" and @role="rowgroup"]
+  nameButton: css=[col-id="name"]
+  prefixButton: xpath=//div[@col-id="prefix"]
+  ownerButton: xpath=//div[@col-id="owner"]
+  customerButton: xpath=//div[@col-id="customer"]
+  domainButton: xpath=//div[@col-id="domain"]
+  visibilityButton: xpath=//div[@col-id="is_public"]
+  tagsButton: xpath=//div[@col-id="tags"]
+  tableRowsName: xpath=//*[@class="ag-cell ag-cell-not-inline-editing ag-cell-normal-height" and @col-id="name"]
+  PaginationValues: xpath=//*[@class="InputFieldBorderless__InputFieldBorderlessDiv-sc-1wst4uq-0 honPEc InputField__InputFieldDiv-sc-108vxlq-0 gxpEAT PaginationForm__StyledInput-sc-14gdbax-3 csOXbR" and @data-component-id="nokia-react-table-paginationwidget-inputField"]
+  nextButton: css=[data-component-id="nokia-react-table-paginationwidget-nextButton"]
+  allProjectsAlertWarnBtn: xpath=//button[@data-component-id="nokia-react-components-modalalertwarn-okay"]
+  allProjectsCancelBtn: xpath=//button[@data-component-id="nokia-react-components-modalalertwarn-cancel"]
+  prefixInput: xpath=(//input[@data-component-id="nokia-table-text-floating-filter-inputactions-input"])[1]
+  projectNameInput: xpath=(//input[@data-component-id="nokia-table-text-floating-filter-inputactions-input"])[2]
+  TagsInput: xpath=(//input[@data-component-id="nokia-table-text-floating-filter-inputactions-input"])[5]
+  selectProject: xpath=//div[@class="ag-center-cols-container"]
+  unSelectProject: xpath=//input[@type='checkbox' and @aria-label='Press Space to toggle row selection (checked)']
+  DePrefixbtn: xpath=(//button[@data-component-id="nokia-table-text-floating-filter-inputactions-insiderighticonbutton"])[1]
+  DePJNamebtn: xpath=(//button[@data-component-id="nokia-table-text-floating-filter-inputactions-insiderighticonbutton"])[2]
+  DeTagsbtn: xpath=(//button[@data-component-id="nokia-table-text-floating-filter-inputactions-insiderighticonbutton"])[6] 
+  requestAccessbtn: id=requestAccess
+  reasonForAccessText: xpath=//textarea[@name='reasonForAccess']
+  requestPrivatePjAccess: xpath=//button[normalize-space(text())='Request']
+
+navigationBar:
+  myProjectsButton: id=myProjectsButton
+  allProjectsButton: id=allProjectsButton
+  archivedProjectsButton: xpath=(//div[contains(@class, "sidebar-item")])[3]
+  globalSearchButton: xpath=//button[contains(@class, 'search-by-dropdown_toggle') and contains(text(), 'Search by')]
+  menuSearch: css=.dropdown-menu-search.show
+  searchTestCase: xpath=//span[contains(@class,'tc-title')]
+  searchPageTestCase: xpath=//li[@class='result-item']
+  verifyResult: id=globalSearchNav
+  VerifyResultSearchPage: xpath=//input[@data-component-id='nokia-react-components-inputfield'] 
+  VerifyResultInput: xpath=//input[contains(@class,'search-text')]
+  SearchPageAccessRights: xpath=//div[@data-testid='nokia-react-components-modalalertconfirm']//span[contains(text(),'You do not have the access rights')]
+  searchBtn: xpath=//button[@class='search-btn']
+  UnselectAll: xpath=//button[contains(., 'Unselect All')]
+
+dashboard:
+  editProject: id=editProject
+  editUsers: id=editUsers
+  myTestCasesButton: id=myTestCases
+#  editMilestone: id=editMilestoneBtn
+  editMilestone: xpath=//div[h3[normalize-space()='Milestones']]//button
+  createMilestone: id=createMilestoneBtn
+  saveMilestone: xpath=//button[@data-component-id="nokia-react-components-button" and text()="Save"]
+  summaryCard: xpath=//html/body/div[1]/div/div[3]/div[1]/div/div[1]
+  project_Name: xpath=//div[contains(@data-component-id, "nokia-react-components-paper")]/div/table/tbody/tr[1]/td[2]/span
+  project_Prefix: xpath=//div[contains(@data-component-id, "nokia-react-components-paper")]/div/table/tbody/tr[2]/td[2]/span
+  project_Owner: xpath=//div[contains(@data-component-id, "nokia-react-components-paper")]/div/table/tbody/tr[3]/td[2]/span
+  DashboardButton: id=myDashboard
+  # projectSwitchDropDown: xpath=//div[@class="css-1qajzci-indicatorContainer"]
+  projectSwitchDropDown: xpath=//div[@class="css-dbwclr-container"]
+  MilestoneMoreButton: xpath=//button[contains(@class, 'MoreButton__StyledIconButton-sc-mi3d34-2')]
+  MilestoneDeleteButton: xpath=//div[contains(@id, 'deleteBtn')]//div[contains(text(), 'Delete')]
+  MilestoneDeleteConfirm:  xpath=//button[text()='Delete']
+  RDPidAlertOK: xpath=(//button[@data-component-id="nokia-react-components-modalalerterror-okay"])[last()]
+  cancelEditProject: xpath=//button[text()='Cancel']
+  RefreshMilestone: xpath=//button[contains(@class,'hXZpgY') and normalize-space()='ReFresh Milestone']
+  # DashboardMilestoneMore: xpath=//div[@data-component-id="nokia-react-components-morebutton-iconmenu"]/button
+  DashboardMilestoneMore: xpath=//button[contains(@class, 'view-btn') and contains(text(), 'View')]
+  DashboardMilestoneEdit: xpath=//div[.//svg[contains(@class, 'Edit__NSPSvgIcon')] and contains(., 'Edit')]
+  DashboardMilestoneType: xpath=//div[@id="purposeType"]//div[@data-component-id="nokia-react-components-dropdown"]
+  # cancelMilestone: xpath=//button[@data-component-id='nokia-react-components-button' and text()='Cancel']
+  cancelMilestone: xpath=//button[@data-component-id='nokia-react-components-button' and contains(@class, 'cancel-btn')][text()='Cancel']
+
+  cancelSearchButton: xpath=//button[contains(@class, 'jSEUxp') and text()='Cancel']
+  
+usersPage:
+  searchUser: xpath=//input[@id="search" and @placeholder="Search"]
+  userRoleDropdown: xpath=//div[@data-component-id="nokia-react-components-dropdown"]
+  addUserRole: xpath=//div[contains(@class, 'user-role')]//button
+  saveButton: xpath=//button[contains(text(), 'Save')]
+  removeUserRole: xpath=//div[contains(@class, 'user-role')]//button
+  transOwnerBtn: xpath=//button[@data-component-id="nokia-react-components-button" and text()="Transfer Ownership"]
+  closeButton: xpath=//button[contains(text(), 'Close')]
+  okButton: xpath=//button[@type='submit' and text()='OK']
+  setAsUserBtn: xpath=//div[@class="user-role"]//button[@data-component-id="nokia-react-components-iconbutton"]
+  userEmail: xpath=//div[@class="user-email"]
+  # userEmail: xpath=//div[@class="user-email"]
+  # userEmail: xpath=//div[@class="user-email"]
+  # userEmail: xpath=//div[@class="user-email"]
+
+importProject:
+  projectNameInput: xpath=//input[@placeholder="Enter project name"]
+  projectSummaryInput: xpath=//div[contains(@class, 'ql-editor')]
+  projectVisibility: xpath=//div[@name="visibility"]
+  # uploadFile: //div[@data-component-id='nokia-react-components-fileuploader']//input[@type='file']
+
+createProject:
+  templateDropdown: xpath=//div[@id="projectTemplateDropdown"]/div
+  # templateDropdown: id=projectTemplateDropdown
+  # projectTemplateSandbox: xpath=//div[@data-component-id='nokia-react-components-dropdown-item1']
+  projectTemplateSandbox: xpath=//div[contains(@class, 'MenuItem__DefaultLabel-sc-1u8yerr-1') and contains(text(), 'Sandbox')]
+  projectPrefixInput: id=projectPrefixInput
+  projectNameInput: id=projectNameInput
+  domainIPNetworks: id=projectDomain1
+  domainFixedNetworks: id=projectDomain2
+  domainOpticalNetworks: id=projectDomain3
+  domainCloud: id=projectDomain4
+  domainOther: id=projectDomain5
+  # projectSummaryInput: xpath=//div[@id="projectSummaryInput"]/div[2]/div[1]
+  projectSummaryInput: xpath=//div[contains(@class, 'ql-editor')]
+  projectNextButton: id=projectCreateButton
+  projectSubmitButton: id=projectSubmitButton
+  projectCancelButton: xpath=//button[text()='Cancel']
+  # projectVisibility: xpath=//div[@id="projectVisibility"]/div/div
+  projectVisibility: xpath=//*[@id="projectVisibility"]/div[1]
+  projectVisibilityPrivate: xpath=//div[contains(@class, "PopperDiv")]/div/div/div[1]/div
+  projectVisibilityPublic: xpath=//div[@data-component-id='nokia-react-components-dropdown-item1']
+  projectStartDate: id=projectStartDate
+  projectSelectCurrentDate: xpath=//*[contains(@class, '--today')]
+  projectSelectNextMonth: xpath=//*[@class="react-datepicker__navigation react-datepicker__navigation--next"]
+  projectEndDate: id=projectEndDate
+  projectSelectEndDate: xpath=//*[contains(@class, '--001')]
+  projectTagsInput: xpath=//input[@data-component-id='nokia-react-components-multiselectchips-msc-input']
+  projectTagsSelectTag: xpath=//div[contains(@class, "PopperDiv")]/div/div/div/div[1]
+  projectRDPID: id=rdp_id_input
+  duplicateRDPDialog: xpath=//*[@data-component-id="nokia-react-components-dialogcontent-label" and contains(text(), 'Duplicate JPC Project ID')]
+  duplicateRDPAlert: xpath=//*[@data-component-id="nokia-react-components-modalalertwarn-okay"]
+  projectTags: id=projectTagsInput
+  TagsIcon: xpath=//div[@data-component-id="nokia-react-components-multiselectchips-icon"]
+  CloseAlertModal: xpath=//div[@data-testid='nokia-react-components-modalalertwarn']//button[text()='Ok']
+  ModalAlertMessage: xpath=//div[@data-testid='nokia-react-components-modalalertwarn']//div[contains(@class,'DialogContent__StyledChildContainer')]
+  Modalalertwarn: data-testid=nokia-react-components-modalalertwarn
+  addRemoteRepository: id=addRemoteRepository
+  searchRemoteRepository: xpath=//input[@placeholder="Search Remote Repository"]
+  addConfirmBtn: xpath=//button[@data-component-id="nokia-react-components-button" and text()="add"] 
+  # addTags: xpath=//*[@class="AddCircle__NSPSvgIcon-sc-1fuzf5i-0 eXgxaU"]
+  addTag: id=addTag
+  tagName: xpath=//input[@placeholder="Enter a name"]
+  tagSaveBtn: xpath=(//button[@data-component-id="nokia-react-components-button" and text()="Save"])[2]
+  tagErrOKBtn: xpath=(//button[@data-component-id="nokia-react-components-modalalerterror-okay" and text()='Ok'])[last()]
+  tagCancelBtn: xpath=(//button[normalize-space(text())='Cancel'])[2]
+  ProjectFileButton: xpath=//button[@id="uploadFile"]
+  EditProjectCreateButton: xpath=//button[@id='projectCreateButton']
+  projectSaveButton: xpath=//button[@data-component-id='nokia-react-components-modalalertwarn-okay']
+  projectJPCIDgreyout: xpath=//input[@placeholder="Enter JPC Artifact ID" and @disabled='']
+  jpcArtifactId: xpath=//input[@name="jpc_artifact_id"]
+  checkButton: xpath=//button[@id='checkJPC']
+  JPCinfo: xpath=//div[@data-component-id="nokia-react-components-paper"]
+  # scopePkgDropdown: xpath=(//div[@data-component-id="nokia-react-components-dropdown"])[last()]
+  # scopeInfo: xpath=(//div[@data-component-id="nokia-react-components-paper"])[2]
+  createtagSaveBtn: xpath=//button[@data-component-id="nokia-react-components-button" and text()="Save"]
+  closeJPCprojectID: xpath=(//*[@class="Close__NSPSvgIcon-sc-hf7mpp-0 fQDGgv"])[2]
+  closeScopePkgID: xpath=(//*[@class="Close__NSPSvgIcon-sc-hf7mpp-0 fQDGgv"])[3]
+  scopePackageID: xpath=//input[@name="scope_package_id"]
+  jpcProjectID: xpath=//input[@name="jpc_project_id"]
+  # prefixDuplicate: xpath=//small[@class='text-danger' and contains(., 'Prefix already in use')]
+  prefixDuplicate: xpath=//div[@data-component-id='nokia-react-components-dialogcontent-container' and contains(., 'Project request already existed by prefix')]
+
+  prefixDuplicateErrorOk: xpath=(//button[@data-component-id="nokia-react-components-modalalerterror-okay" and text()='Ok'])[2]
+  projectRequestCancelBtn: xpath=//button[normalize-space(text())='Cancel']
+  userCount: xpath=//div[contains(@class, 'row') and .//span[@class='text-truncate']]
+  ownerRole: xpath=//div[contains(@class,'col-sm-4')]//*[contains(., 'Owner')]
+  projectSummary: xpath=//div[@name='summary']//div[contains(@class, 'ql-editor')]
+  leaveProjectBtn: xpath=//button[@id='editUsers']/following::button[1]
+  leaveProjectConfirmBtn: xpath=//button[contains(@class, 'Button__StyledButton') and text()='OK']
+  # milestoneErrorMessage: xpath=//div[@class='col-sm-4']//small[contains(@class, 'text-danger') and contains(text(), 'Percentage must be between 0 and 100')]
+  milestoneErrorMessage: xpath=//small[@class='text-danger' and contains(text(), 'Percentage must be between 0 and 100')]
+  projectDateClose: xpath=//button[text()='close']
+  repoName: xpath=//input[@placeholder="Enter Name"]
+  repoURL: xpath=//input[@placeholder="Enter URL"]
+  repoType: xpath=//div[@data-component-id="nokia-react-components-dropdown-label" and text()="Select item"]
+  branch: xpath=//input[@name="branch"]
+  vcstoken: xpath=//input[@name="vcs_token"]
+  repoDeleteBtn: xpath=(//button[@data-component-id="nokia-react-components-iconbutton"])[last()]
+  addRepoConfirm: xpath=//button[@data-component-id="nokia-react-components-button" and text()="Add"]
+  projectState: xpath=//label[normalize-space(text())='State']/following-sibling::div[@data-component-id='nokia-react-components-dropdown']
+
+homePage:
+  projectSearchBar: id=myProjectsSearch
+  projectSelectMenu: /div/div/div/div/div/div/button
+  editProjectManuButton: xpath=//div[@data-component-id='nokia-react-components-morebutton-iconmenu']//button[1]
+  editProjectButton: xpath=//div[@id='editProjectButton']//div[1]
+  archiveButton: xpath=//div[@id='archiveButton']//div[1]
+  changeStatusButton: xpath=//div[@id='changeStatusButton']//div[1]
+  changestatusDropdown: xpath=//div[normalize-space(text())='Inactive']
+  deleteProjectButton: id=deleteProjectButton
+  currentStatusDropdown: xpath=//*[@id="currentStatusDropdown"]/div[1]
+  saveChangeStatus: xpath=//button[text()='Cancel']/following-sibling::button
+  changeStatusToInactive: id=changeStatusToINACTIVE
+  changeStatusToBlocked: id=changeStatusToBLOCKED
+  changeStatusSubmit: id=changeStatusSubmit
+  deleteProjectSubmit: xpath=//div[contains(@data-component-id, "buttonrow")]/div[2]/button[2]
+  editProjectdisabled: //div[@id="editProjectButton" and @disabled=""]
+  sidebarToggle: xpath=//button[@class="toggle-btn"]
+  homeButton: xpath=(//button[@name='Home'])[1]
+
+createTestCase:
+  titleInput: id=titleInput
+  originTCID: xpath=//input[@placeholder="Enter a test case ID"]
+  checkButton: xpath=//button[normalize-space(text())='Check']
+  versionDropdown: xpath=//label[normalize-space(text())='Versions']/following-sibling::div[@data-component-id='nokia-react-components-dropdown']
+  syncButton: xpath=//button[normalize-space(text())='Sync']
+  # summaryInput: xpath=/html/body/div[1]/div/div[3]/div/div/div[2]/div/div/form/div[3]/div[4]/div/div/div[2]/div[1]
+  summaryInput: xpath=//div[contains(@class, 'ql-editor')]
+  summaryInput2: xpath=//html/body/div[1]/div/div[3]/div/div/div[2]/div/div/div/form/div[3]/div[3]/div/div/div/div[2]/div[1]
+  scenarioAddStepButton: id=scenarioAddStepButton
+  scenarioActionInput: id=scenarioActionInput
+  scenarioExpectedResultsInput: id=scenarioExpectedResultsInput
+  estimatedTimeInput: xpath=//input[@name='est_man_exec_time'] 
+  estimatedTimeInputAuto: xpath=//input[@name='est_auto_exec_time']  
+  modeSelect: xpath=//div[@id="modeSelect"]/div[1]/div[1]
+  stateSelect: xpath=//div[@id="stateSelect"]/div[1]/div[1]
+  prioritySelect: xpath=//div[@id="prioritySelect"]/div[1]/div[1]
+  complexitySelect: xpath=//div[@id="complexitySelect"]/div[1]/div[1]
+  candidateSelect: id=candidateSelect
+  selectDropdown: xpath=//div[@data-component-id='nokia-react-components-dropdown-item1']
+  inputTag: id=inputTag
+  inputTagText: xpath=//input[@data-component-id='nokia-react-components-multiselectchips-msc-input']
+  selectDropdownTag: //div[contains(@data-component-id, "nokia-react-components-animateddiv")]/div/div[1]/div/span
+  createTestCaseButton: id=createTestCaseButton
+  goToHomePage: xpath=//div[contains(@id, 'root')]/div/div/div/a
+  templateDropdown: xpath=//div[@id='testCaseTemplateDropDown']/div[1]
+  statusDropdown: xpath=//div[@id='stateSelect']/div[1]
+  priorityDropdown: xpath=//div[@id='prioritySelect']/div[1]/div[1]
+  prioritComplexity: xpath=//div[@id='complexitySelect']/div[1]/div[1]
+  customerTCID: id=customerTCIDInput
+  editTestPlanManue: xpath=//span[normalize-space(text())='Edit']
+  deleteTestCaseMenu: xpath=//span[normalize-space(text())='Delete']
+  addTestSuite: xpath=//span[text()='Add Test Suite' and @class='context-menu-title']/parent::div
+  inputTestSuite:  xpath=//label[contains(.,'Name *')]/following::input
+  saveButton: xpath=//button[text()='Close']/following-sibling::button
+  testCaseImportedSuccessMsg: xpath=//div[normalize-space(text())='Test Case Imported Successfully.']
+  filterTestCaseTitle: xpath=(//label[normalize-space(text())='Test Case Title / Test Suite Name']/following::input)[1]
+  importButton: xpath=(//button[normalize-space(text())='Import'])[last()]
+  selectProject: xpath=//div[text()='Select project']/following-sibling::div
+  testCaseTreeTitle: xpath=(//span[@class='rc-tree-title']//span)[1]
+  importTestCaseFromAnotherProject: xpath=//span[normalize-space(text())='Import Test Case from Another Project']
+  importTestSuiteFromAnotherProject: xpath=//span[normalize-space(text())='Import Test Suite from Another Project']
+  createTestCaseFromContextmenu: xpath=//span[normalize-space(text())='Create Test Case']
+  importFromTestLink: xpath=//span[normalize-space(text())='Import from TestLink']
+  copyTestCaseWithinProject: xpath=//span[normalize-space(text())='Copy Test Cases within this Project']
+  delMultipleTestCases: xpath=//span[normalize-space(text())='Delete multiple Items']
+  delTestSuite: xpath=//span[normalize-space(text())='Delete Test Suite']
+  arrowCollapse: xpath=//*[contains(@class, 'ArrowCollapseVertical')]/parent::button
+  arrowExpand: xpath=//*[contains(@class, 'ArrowExpandVertical')]/parent::button
+  delMultipleIcon: xpath=(//*[contains(@class, "Delete__NSPSvgIcon")]/parent::button)[1]
+  selectTestSuite: xpath=(//span[contains(.,'Equipment Manager')]/following::input)[1]
+  moveTestCase: xpath=//span[normalize-space(text())='Move']
+  addTestToMove: xpath=(//input[@data-component-id='nokia-react-components-labeledinputcheckbox-checkbox'])[2]
+  moveButton: xpath=//button[text()='Cancel']/following-sibling::button
+  testCase1: xpath=(//span[@class='rc-tree-node-content-wrapper rc-tree-node-content-wrapper-normal'])[1]
+  selectTestCase: xpath=//span[contains(text(), 'Test case')]
+  deleteTestCase: xpath=//*[@class="Delete__NSPSvgIcon-sc-1gkkvk9-0 gQIYOe"]
+  deleteTestCaseOK: xpath=//button[@data-component-id='nokia-react-components-modalalertconfirm-okay'][contains(.,'Delete')]
+  uploadFile: //div[@data-component-id='nokia-react-components-fileuploader']//input[@type='file']
+  filesURL: id=files_urlInput
+  originTcNum: xpath=(//div[@data-component-id="nokia-react-components-toolbargroup"])[1]
+  importTcNum: xpath=(//span[@class="rc-tree-title"])[1]
+  testCaseTreeArrow: xpath=//span[@class="rc-tree-switcher rc-tree-switcher_close"]//span[@class="custom-arrow"]
+  testcaseNumberSerch: xpath=//input[@id="search" and @placeholder="Search"]
+  dialogContent: xpath=//div[@data-component-id="nokia-react-components-dialogcontent"]
+  copyTestCase: xpath=(//input[@role="combobox"])[2]
+  copyTestCaseButton: xpath=//button[contains(text(), 'Copy')]
+  TC_FullTextButton: xpath=//div[@role='treeitem']
+  TC_AddVersionButton: xpath=//div[@class='context-menu open']//div[@class='context-menu-item'][1]//span[@class='context-menu-title' and text()='Add Version']
+  TC_VersionButton: xpath=//div[@data-component-id='nokia-react-components-dropdown']
+  TC_Version_MoreButton: xpath=//div[@data-component-id="nokia-react-components-morebutton-iconmenu"]
+  # TC_Version_ActiveButton: xpath=//button[@data-component-id='nokia-react-components-button' and text()='Set Active']
+  TC_Version_ActiveButton: id=setActiveTestCaseVersionButton
+  variablesTabBtn: id=variablesTabBtn
+  createVariableMapBtn: id=createVariableMapBtn
+  listOfVariableMapBtn: id=listOfVariableMapBtn
+  varNameFilter: xpath=(//input[@type='text' and @data-component-id='nokia-table-text-floating-filter-inputactions-input'])[1]
+  varMoreButton: xpath=//*[contains(@class, 'MoreHorizontal__NSPSvgIcon')]
+  deleteVarButton: xpath=//*[contains(@class, 'Delete__NSPSvgIcon')]
+  variableMapName: xpath=//input[@placeholder="Enter variable map name"]
+  varTestCase: xpath=(//input[@role='combobox'])[2]
+  varTestCaseVersion: xpath=(//input[@role='combobox'])[3]
+  varTestCaseRobot: xpath=(//input[@role='combobox'])[4]
+  varTestCaseFetch: xpath=//button[normalize-space(text())='Fetch']
+  varTestIDFilter: xpath=(//input[@type='text' and @data-component-id='nokia-table-text-floating-filter-inputactions-input'])[1]
+  editVarButton: xpath=//*[contains(@class, 'Edit__NSPSvgIcon-sc-ttgx9d-0')]
+  vendorEditButton: id=vendorEditButton
+  skipKeyButton: xpath=//button[text()='Skip']
+  textArea: xpath=//textarea[@name='value']
+  updateVarButton: xpath=//button[text()='Update']
+  editVarSaveButton: xpath=//button[@type="submit"]
+  createVariableMapButton: id=createVariableMapButton
+  editTestCase: id=editTestCase
+  TC_SUMMARY_EDITOR: xpath=//div[@class='ql-editor' and @contenteditable='true']
+  UpdateTCButton: xpath=//button[@id='createTestCaseButton' and text()='Update']
+  cancelTCButton: xpath=//button[text()='Cancel']
+  Refresh_TC: xpath=//button[.//svg[contains(@class, 'Refresh__NSPSvgIcon-sc-12n13t8-0')]]
+  warningMessage: xpath=//div[@data-component-id="nokia-react-components-dialogcontent-container"]/span
+  warningMessageDetail: xpath=//span[contains(text(), "Access to this project is restricted")]
+  CancelSerchButton:    xpath=//button[.//*[contains(@class, 'CloseCircleOutline__NSPSvgIcon-sc-fg11t-0')]]
+  Error_Modal_OK_Button: xpath=//button[@data-component-id='nokia-react-components-modalalerterror-okay']
+  TestSuiteCreateButton: xpath=//button[text()='Create']
+  copyTestSuiteWithinProject: xpath=//span[normalize-space(text())='Copy Test Suite within this Project']
+  fieName: id=file_name
+  searchUnderCopyTestCase: xpath=//input[@placeholder="Search" and contains(@class, 'search-input')]
+  error_message: xpath=//div[@data-component-id="nokia-react-components-dialogcontent-container"]//div[contains(text(), 'sufficient rights')]
+  sufficient_rights_OK_Button: xpath=//button[@data-component-id="nokia-react-components-modalalerterror-okay" and contains(text(), 'Ok')]
+  search_Input: xpath=//input[@data-component-id='nokia-react-components-inputfield' and @placeholder='Search Test Case']
+  sortTestCase: xpath=//button[normalize-space(.)='Sort Test Cases']
+  selectSortBy: xpath=//div[@data-component-id='nokia-react-components-dropdown']
+  sortTestCaseDescending: id=ascOrDesTestCaseSortBtn
+  saveOrderBtn: id=submitTestCaseSortBtn
+  filterTestCase: xpath=//button[contains(., 'Filter Test Cases')]
+  clearFilterBtn: id=clearAllFiltersBtn
+  filterByTag: id=tagCollapBtn
+  searchFilterTag: id=searchFilterTag
+  filterByExecutionType: id=executionCollapBtn
+  executionTypeManual: id=executionType_Manual_0
+  executionTypeAuto: id=executionType_Automated_1
+  filterByStatus: id=statusCollapBtn
+  filterByComplexity: id=complexityCollapBtn
+  complexityLow: id=complexity_Low_0
+  complexitynormal: id=complexity_Normal_1
+  complexityHigh: id=complexity_High_2
+  filterByCandidate: id=candidateCollapBtn
+  applyFilterBtn: id=applyFilterTestCaseBtn
+  resetFilterBtn: id=resetFilterTestCaseBtn
+  addPreconditionBtn: xpath=//span[normalize-space()='Add Precondition']/ancestor::div[1]
+  preconditionNameEditor: xpath=(//div[contains(@class, 'ql-editor') and @contenteditable='true'])[2]
+  preconditionDescEditor: xpath=(//div[contains(@class, 'ql-editor') and @contenteditable='true'])[3]
+  importTestCaseFromGlobalSearch: xpath=//span[normalize-space(text())='Import Test Case from Global Search']
+  selectPreconditionBtn: id=selectPreconditionButton
+  removePreBtn: id=removePreBtn
+  finishPreBtn: xpath=//button[@type='submit' and normalize-space(text())='Finish']
+  uploadFileBtn: xpath=//button[@id='uploadFile' and normalize-space(.)='Upload File']
+
+createTestBench:
+  myTestBench: id=myTestBench
+  createTestBenchButton: id=createTestBenchBtn
+  importTestBenchBtn: id=importTestBenchBtn
+  testBenchNameInput: id=testBenchNameInput
+  # addTestBenchButton: id=createTestBenchButton
+  testBenchEditButton: id=testBenchEditButton
+  testBenchCopyButton: id=testBenchCopyButton
+  testBenchExportButton: id=testBenchExportButton
+  testBenchDeleteButton: id=testPlanDeleteButton
+  exportJSON: id=json
+  exportYAML: id=yaml
+  exportButton: xpath=//button[normalize-space(text())='Export']
+  cancelButton: xpath=//button[normalize-space(text())='Cancel']
+  importTestBench: //div[@data-component-id='nokia-react-components-fileuploader']//input[@type='file']
+  importConfirm: xpath=//button[@type='submit' and normalize-space(text())='Import']
+  importConcel: xpath=//button[@type='reset' and normalize-space(text())='Cancel']
+  confirmDelete: xpath=//button[@data-component-id='nokia-react-components-modalalertconfirm-okay']
+  addTestBenchButton: xpath=//div[@data-component-id="nokia-react-components-labeledchipdropdown-chipdropdown-label" and text()="Add test bench"]
+  addBenchElementButton: id=addBenchElementButton
+  benchElementNameInput: id=benchElementNameInput
+  productDropdown: id=productSelectionInput
+  manageReleaseButton: id=manageReleaseButton
+  createReleaseBtn: xpath=//button[@name='Add Release' and text()='Add release']
+  releaseDropdown: xpath=//div[@data-component-id='nokia-react-components-dropdown-label' and text()='Select Release']
+  buildDropdown: xpath=//div[@data-component-id='nokia-react-components-dropdown-label' and text()='Select Build']
+  enterReleaseVersion: xpath=//input[@placeholder="Enter the version"]
+  enterBuildNumber: xpath=//input[@placeholder="Enter the build number"]
+  releaseAddSave: xpath=//button[@data-component-id="nokia-react-components-button" and text()="Save"]
+  finishManageReleaseBtn: id=finishManageReleaseButton
+  testBenchElementCreateButton: id=testBenchElementCreateButton
+  generateMasterKeyButton: xpath=//button[normalize-space(text())='Generate Master Key']
+  masterKeyModal: xpath=//div[@data-component-id='nokia-react-components-dialogcontent']
+  masterKeyTextElement: xpath=//ul[@class='d-flex']//b[1]
+  masterKeyModalCloseButton: xpath=//div[contains(@class,'ModalDialog__StyledIconWrapper')]//button[1]
+  submmitTestBenchButton: xpath=//button[text()='Cancel']/following-sibling::button
+  inputProductDropdown: xpath=//div[text()='Select the product']/following-sibling::div/input
+  inputProductDropdown2: xpath=(//input[@aria-autocomplete="list"])[last()]
+  delErr: xpath=//label[@data-component-id="nokia-react-components-dialogcontent-label" and text()='Error']
+  delErrOk: xpath=(//button[text()='Ok'])[3]
+  # elementMenuButton: xpath=(//button[contains(@id,'element-optionBtn')]//*[name()='svg'])[1]
+  # elementEditButton: xpath=(//div[@data-component-id='nokia-react-components-menuitem']/following-sibling::div)[1]
+  # ignoreMasterKey: xpath=//button[normalize-space(text())='Ignore']
+  # description: xpath=//textarea[@placeholder='Enter description']
+  # submmitElement: xpath=(//button[text()='Cancel']/following-sibling::button)[2]
+  exceededError: xpath=//small[contains(@class,'text-danger') and contains(text(),'exceeded the limit')]
+
+
+createTestPlan:
+  myTestPlans: id=myTestPlans
+  addTestSetButton: id=addTestSetButton
+  addTestBenchButton: id=addTestBenchButton
+  addtestBenchSaveButton: xpath=(//button[normalize-space(text())='Save'])[2]
+  testSetNameInput: id=testSetNameInput
+  testSetTestCasesSelect: id=treechecked
+  testSetAddButton: id=testSetAddButton
+  testSetFolder: xpath=//span[@id='testSetFolder' and contains(text(), 'Test_Set')]  
+  testSetDeleteButton: id=testSetDeleteButton
+  testSetDelete: xpath=//button[@data-component-id='nokia-react-components-modalalertconfirm-okay']
+  addTestPlanButton:  xpath=//div[@data-component-id='nokia-react-components-labeledchipdropdown-chipdropdown']
+  createTestPlanButton: id=createTestPlanBtn
+  importTestPlanButton: id=importTestPlanBtn
+  importTestPlanWarnBtn: xpath=//button[@type='submit' and text()='OK']
+  testPlanStateDropdown: id=testPlanStateDropdown
+  testPlanSummaryInput: xpath=//div[contains(@class, 'ql-editor')]
+  testPlanStateDropdownActive: id=testPlanStateDropdown
+  testPlanNameInput: id=testPlanNameInput
+  testPlanTemplate: xpath=//div[@data-component-id='nokia-react-components-dropdown']//div[contains(@class, 'DDAnimatedPopper__StyledLabel') and text()='Standardized']
+  testPlanStartDate: id=testPlanStartDate
+  testPlanEndDate: id=testPlanEndDate
+  addTestCaseButton: id=addTestCaseButton
+  removeTestCaseButton: xpath=//button[@id="addTestCaseButton"]
+  addTestCaseCheckbox: id=treechecked
+  # addTestCaseClose: xpath=/html/body/div[17]/div/div/div[3]/div[2]/button[2]
+  addTestCaseClose: id=addTestCaseClose
+  testPlanNextButton: id=testPlanNextButton
+  # testPlanBurgerMenu: id=testPlanBurgerMenu
+  testPlanBurgerMenu: xpath=//button[@data-component-id="nokia-react-components-iconbutton"]
+  testPlanEditButton: id=testPlanEditButton
+  testPlanDeleteButton: id=testPlanDeleteButton
+  testPlanDownloadButton: id=testPlanDownloadButton
+  testPlanAddMilestone: id=testPlanAddMilestoneButton
+  testPlanCloneButton: id=testPlanCloneButton
+  testPlanReportExport: id=group-report-button
+  testPlanExportExcel: id=testPlanExportExcel
+  testPlanGenerateReport: id=testPlanGenerateReportButton
+  testPlanGenerateButton: xpath=//button[normalize-space()='Generate']
+  testPlanReportTitle: xpath=//input[@name='title']
+  addCondition: xpath=//button[text()='Add Condition']
+  addMilestone: xpath=//button[@id='saveMilestoneBtn']
+  SubmitMilestone: xpath=//button[@type="submit"]
+  CancelMilestone: xpath=//button[contains(@class, 'cancel-btn')]
+  downloadButton: xpath=//button[@type='submit' and contains(text(), 'Download')]
+  milestoneCriterion: xpath=//label[contains(@class, 'milestoneCriterionLabel')]/following-sibling::div[1]/div[1]
+  milestoneExpectationType: xpath=//label[contains(@class, 'milestoneExpectationTypeLabel')]/following-sibling::div[1]/div[1]
+  milestoneExpectation: xpath=//input[@name="expectation"]
+  milestoneMode: xpath=//label[contains(@class, 'milestoneModeLabel')]/following-sibling::div[1]/div[1]
+  milestonePriority: xpath=//label[contains(@class, 'milestonePriorityLabel')]/following-sibling::div[1]/div[1]
+  milestoneStatus: xpath=//label[contains(@class, 'milestoneStatusLabel')]/following-sibling::div[1]/div[1]
+  milestoneType: xpath=//div[@data-component-id='nokia-react-components-dropdown-menu']
+  ExecutionType: xpath=//div[@data-component-id='nokia-react-components-dropdown-animatedpopper' and contains(@class, 'PopperDiv__PopperDivComp-sc-1xfc8ij-0')]
+  ExecutionReason: xpath=//div[@data-component-id='nokia-react-components-dropdown-animatedpopper' and contains(@class, 'PopperDiv__PopperDivComp-sc-1xfc8ij-0')]
+  testPlanRDPid: xpath=//input[@placeholder="Enter RDP ID"]
+  RDPerrorOKbtn: xpath=(//button[@data-component-id="nokia-react-components-modalalerterror-okay"])[last()]
+  testPlanList: id=testPlanList
+  expandAllBtn: xpath=//button[.//text()[normalize-space()='Expand All']]
+  serviceDeliverID: xpath=//div[@data-component-id='nokia-react-components-dropdown-label' and text()='Select item']
+  milestoneName: xpath=//input[@name="name"]
+  milestoneSelectdate: xpath=//input[@placeholder="Select end date"]
+  testPlanNoRights: xpath=//div[@data-component-id="nokia-react-components-dialogcontent-container" and contains(text(), "The user does not have sufficient rights")]
+  testPlanNoRightsOKButton: xpath=(//button[@data-component-id="nokia-react-components-modalalerterror-okay"])[last()]
+  closeServiceID: xpath=//*[@class="Close__NSPSvgIcon-sc-hf7mpp-0 fQDGgv"]
+  testPlanSDid: xpath=//input[@name="sd_id"]
+  cancelEditTestPlan: xpath=//button[normalize-space(text())='Cancel']
+  checkRDPidButton: xpath=//button[normalize-space(text())='Check']
+  editTestPlanBtn: id=editTestPlan
+  #testPlanSummaryInput: xpath=//div[@contenteditable='true']//p[1]
+  tamplate: xpath=(//div[@data-component-id='nokia-react-components-dropdown-label'])[2]
+  # testPlanID: xpath=//div[@class="col"]/h6[text()="Plan ID"]/following-sibling::span
+  testPlanID: xpath=//div[@class='col'][h6[normalize-space(text())='Plan ID']]/span
+  SVG_LOCATOR: xpath=//svg[@class='Certified__NSPSvgIcon-sc-pwwdl9-0 cJGOaP me-2']
+  RDPidViewBtn: xpath=//div[@class='col']/div[1]/h6[text()='RDP ID']/following-sibling::div
+  JPCcloseBtn: xpath=//button[contains(text(), 'Close')]
+  RemoveTCbtn: xpath=//button[@data-component-id="nokia-react-components-button" and text()="Continue"]
+  candidateCollapBtn: id=candidateCollapBtn
+  testCaseTreechecked: id=treechecked
+  importTPProjectBtn: id=importTestPlanFromProjectBtn
+  testSetSortBtn: id=testSetSortBtn
+  testSetSortBy: xpath=//div[@id='testSetSortByDropdown']//div[@data-component-id='nokia-react-components-dropdown']
+  testSetAscOrDesBtn: id=testSetAscOrDesBtn
+  testSetSaveOrderBtn: id=createTestBenchButton
+  # testSetSortBtn: id=testSetSortBtn
+  saveTestSetSortBtn: id=createTestBenchButton
+
+createTestSession:
+  myPlanExecutions: id=myPlanExecutions
+  testPlanList: id=testPlanList
+  createSessionButton: xpath=//button[@id='createSessionButton']
+  testSessionNameInput: id=testSessionNameInput
+  testSessionType: xpath=//div[@id="testSessionType"]/div
+  testSessionTypeSelect1: xpath=//div[@data-component-id="nokia-react-components-dropdown-item1"]
+  testSessionReason: xpath=//div[@id="testSessionReason"]/div
+  testSessionReasonSelect1: xpath=//div[@data-component-id="nokia-react-components-dropdown-item2"]
+  testSessionPurpose: xpath=//div[@id="testSessionPurpose"]/div
+  testSessionPurposeSelect1: xpath=//div[@data-component-id="nokia-react-components-dropdown-item1"]
+  testSessionPurposeSelect2: xpath=//div[@data-component-id="nokia-react-components-dropdown-item3"]
+  testSessionPlanlist:  xpath=//div[@id="testSessionPlanlist"]/div
+  testSessionPlanSelect1: xpath=//*[@data-component-id="nokia-react-components-dropdown-item0"]
+  testSessionVar: xpath=//input[@class="base-react-select__input"]
+  # testSessionSelectAllTestCases: id=testSessionSelectAllTestCases
+  testSessionSelectAllTestCases: xpath=(//span[@class='rc-tree-checkbox'])[1]  
+  testSessionMoreEdit: xpath=//button[@data-component-id='nokia-react-components-iconbutton' and contains(@class, 'MoreButton__StyledIconButton')]
+  testSessionAddButton: id=testSessionAddButton
+  testSessionMoreButton: id=testSessionMoreButton
+  testSessionEditButton: id=testSessionEditButton
+  testSessionDeleteButton: xpath=//div[normalize-space(text())='Delete']
+  testSessionBackButton: id=BackButton
+  testSessionFilterInput: xpath=(//input[@data-component-id='nokia-table-text-floating-filter-inputactions-input'])[2]
+  testSessionSaveButton: xpath=//button[normalize-space(text())='Save']
+  testSessionConfirmDelete: xpath=//button[@data-component-id='nokia-react-components-modalalertconfirm-okay']
+  testSessionTPButton: id=testplan
+  testRunAttachments: xpath=//label[normalize-space(.)="Attachments"]
+  sessionRdpID: xpath=//div[@data-component-id='nokia-react-components-dropdown-label' and text()='Select item']
+  testSessionDropDown: xpath=(//div[@data-component-id="nokia-react-components-dropdown"])[2]
+  viewTestSessionBtn: xpath=(//button[@data-component-id="nokia-react-components-iconbutton"])[2]
+  sessionRdpIDinput: xpath=//input[@id="rdpId"]
+  sessionRdpIDRefresh: xpath=//input[@id='rdpId']/following-sibling::div//button
+  testSessionCloseButton: xpath=//button[text()='Close']
+  alertOKButton: xpath=//button[text()='Ok']
+  # testSessionPlanlist: id=testSessionPlanlist
+  resultFilter: xpath=(//div[@data-component-id="nokia-react-components-dropdown"])[3]
+  filtertable: xpath=//div[@class="ag-center-cols-viewport"]
+  testRunFilterInput: xpath=(//input[@data-component-id='nokia-table-text-floating-filter-inputactions-input'])[5]
+  listRunsButton: xpath=//button[@id='listRunsButton']
+  testRunGrid: xpath=//div[@role='grid']
+  testRunSearchTestCase: xpath=//input[@id='searchTestCase']
+  testRunApply: xpath=//button[@data-component-id='nokia-react-components-button' and contains(text(), 'Apply')]
+  collapSiblePanel: xpath=//div[@data-component-id='nokia-react-components-collapsiblepanel']
+  collapSibleText: xpath=//div[contains(@class, 'CollapsiblePanel__CollapsibleToolbar')]//div[contains(@class, 'collapsible-header-text')]
+  StatusFilterField: xpath=//div[@class="filter-field"]//div[@data-component-id="nokia-react-components-dropdown"]
+  ExecutionMode: //div[@class="filter-field" and ./label[contains(@class, "filter-label") and text()="Execution Mode"]]//div[@data-component-id="nokia-react-components-dropdown"]
+  testSessionTestSet: id=data-source-test-sets  
+  testSessionSyncManifest: xpath=//span[normalize-space(.)="Sync manifest"]
+  testSessionBackBtn: xpath=//button[@type='button' and .//svg[contains(@class,'ChevronLeft')]]
+
+
+remoteExecution:
+  # listRemoteExecution:  xpath=//div[contains(@class, 'Tooltip__ToolTipWrapperDiv')]//span[text()='REMOTE SESSIONS']
+  listRemoteExecution: id=remoteSessionButton
+  createRemoteExecution:  id=createRemoteBtn
+  skipButton: xpath=//button[text()='Skip']  
+  saveVarMapButton: xpath=//button[text()='Save']  
+  # remoteSessionNameInput: xpath=//label[contains(text(), 'Name')] 
+  remoteSessionNameInput: xpath=//input[@placeholder='Enter name']  
+  testSessionEnv: xpath=//div[contains(@data-component-id, 'nokia-react-components-dropdown')]//span[text()='Select Environment']
+  # executeEnvModeDropdown: xpath=//div[contains(@data-component-id, 'nokia-react-components-dropdown')]//span[text()='Sequential']
+  executeEnvModeDropdown: xpath=//div[@data-component-id='nokia-react-components-dropdown-label' and normalize-space()='Sequential']
+  executeEnvOrderDropdown: xpath=//div[@data-component-id='nokia-react-components-dropdown-label' and normalize-space()='Manifest']
+  envTextArea: xpath=(//div[contains(@class, "view-lines")])[1]
+  testSessionVarMap: xpath=(//input[@role='combobox'])[2]
+  testSessionEnvSelect1: xpath=//div[contains(@data-component-id, 'nokia-react-components-dropdown-item7')]//div[contains(text(), 'sats24.12.2')] 
+  openObjectButton: id=openObjectButton
+  envEdite1: xpath=//span[@class="mtk5" and text()='""']/following-sibling::span
+  envEdite2: xpath=//span[contains(text(),'license_in_base64')]
+  envEdite3: xpath=//span[contains(text(),'NTA_LICENSE')]  
+  saveRemoteButton: id=saveRemoteButton
+  cancelRemoteButton: id=cancelRemoteButton
+  remoteSessionMoreButton: xpath=//button[contains(@class, 'MoreButton')]
+  # remoteSessionMoreButton: id=remoteMoreButton
+  remoteSessionEditButton: id=remoteEditButton
+  # remoteSessionRunButton: id=startButton
+  remoteSessionRunButton: xpath=//*[@class='MediaPlay__NSPSvgIcon-sc-e4zda-0 guoCzn']
+  remoteSessionMonitorButton: xpath=//span[@class="TestSessionForm_view_state_btn__GSao+"]
+  remoteSessionMonitorClose: xpath=//button[text()='Close']
+  remoteSessionRunningGreen: xpath=(//*[@class="CheckCircleOutlineLtr__NSPSvgIcon-sc-1ai0u6-0 gKEFyR"])[4]
+  remoteSessionFinishGreen: xpath=(//*[@class="CheckCircleOutlineLtr__NSPSvgIcon-sc-1ai0u6-0 gKEFyR"])[6] 
+  remoteSessionFilterInput: xpath=(//input[@data-component-id='nokia-table-text-floating-filter-inputactions-input'])[1]
+
+
+createTestResult:
+  myPlanExecutions: id=myPlanExecutions
+  testSessionViewButton: id=viewSessionButton
+  addRunButton: id=addRunButton
+  listRunsButton: id=listRunsButton
+  filterTestCase: id=searchTestCase
+  filterTestCaseApplyBtn: xpath=//button[contains(@class, 'filter-button-apply')]
+  executeTestCaseBtn: id=createTemplateBtn
+  testRunNameInput: name=testRunName
+  confirmCreateRun: xpath=//div[contains(@data-component-id, "buttonrow")]/div[2]/button[2]
+  # confirmCreateRun: xpath=//button[normalize-space()='Create']
+  testCaseList: xpath=//div[@data-rbd-droppable-id="container"]
+  executeResultButton: id=executeResultButton
+  testResultMoreButton: id=testResultMoreButton
+  testResultEditButton: id=testResultEditButton
+  testResultDeleteButton: id=testResultDeleteButton
+  # testCaseResultDropdown: xpath=//div[contains(@data-component-id, "nokia-react-components-toolbar")]/div/div[contains(@data-component-id, "nokia-react-components-dropdown")]/div
+  testCaseResultDropdown: xpath=(//div[@data-component-id="nokia-react-components-dropdown-label"])[1]
+  selectDropdownPass: xpath=//div[contains(@data-component-id, "nokia-react-components-animateddiv")]/div/div[1]/div
+  selectDropdownFail: xpath=//div[contains(@data-component-id, "nokia-react-components-animateddiv")]/div/div[2]/div
+  confirmDelete: xpath=//div[contains(@data-component-id, "buttonrow")]/div[2]/button[2]
+  viewResultButton: xpath=//span[contains(@class, 'TestSessionForm_view_state_btn')]
+  viewExecutionTime: xpath=//input[@id="testResultFinishDate"]
+  testResultText:  xpath=//div[@data-component-id='nokia-react-components-dropdown-label']//span[@class='title']  
+  testSessionTreeItem: xpath=//span[text()='RAT_ts_session_name']
+  testCaseNameFilter: xpath=(//input[@type='text' and @data-component-id='nokia-table-text-floating-filter-inputactions-input'])[2]
+  returnTestSession: xpath=(//*[@class="ChevronLeft__NSPSvgIcon-sc-1h86mkf-0 dgOELe"])[last()]
+  addLogsDropdown: xpath=(//div[@data-component-id="nokia-react-components-dropdown-label"])[last()]
+  addLogsTextBtn: xpath=//button[contains(@class, 'TestResultFormRight_tag_text')]
+  addLogsImageBtn: xpath=//button[contains(@class, 'TestResultFormRight_tag_image')]
+  addLogsFileBtn: xpath=//button[contains(@class, 'TestResultFormRight_tag_file')]
+  addLogsTextContent: xpath=//div[@data-placeholder="Enter text content"]
+  addLogsOKBtn: xpath=//button[contains(@class, 'TestResultFormRight_confirm__Wkb2h')]//*[local-name()='svg' and contains(@class, 'CheckCircleOutlineLtr__NSPSvgIcon-sc-1ai0u6-0')]
+  uploadLogsFile: xpath=(//div[@data-component-id='nokia-react-components-fileuploader']//input[@type='file'])[1]
+  backFromExecute: xpath=(//button[@data-component-id="nokia-react-components-iconbutton"])[1]
+  testResultDefectRefID: xpath=(//div[@data-component-id='nokia-react-components-collapsiblepanel-header'])[1]
+  testResultNotes: xpath=(//div[@data-component-id='nokia-react-components-collapsiblepanel-header'])[2]
+  defectRefIDInput: id=defect_ref_id
+  notesInput: xpath=//div[@id='notesInput']//div[contains(@class, 'ql-editor')]
+  viewTestStepLogButton: xpath=//span[normalize-space(.)='log2report_text']
+  viewTestStepImageButton: xpath=//span[normalize-space(.)='log2report_image']
+
+settingsPage:
+  accountMenu: xpath=//div[@data-component-id='nokia-react-banner-app-components-accountmenu']
+  settingsButton: xpath=//div[contains(text(),'Settings')]
+  backButton: xpath=//div[normalize-space(text())="Home"]
+  logoutButton: xpath=//div[@data-component-id='nokia-react-banner-app-components-accountmenu-signout']
+  logoutDialog: xpath=//*[@role="dialog" and @data-testid="nokia-react-components-modaldialog"]
+  logoutConfirm: xpath=//*[@type="button" and contains(text(), 'Sign out')]
+  custom_field_tab: Custom Fields
+  createCustomFieldButton: id=createCustomFieldButton
+  template_tab: Project
+  createProjectTemplateBtn: id=createCustomFieldButton
+  # enJPCintegration: xpath=//label[span[text()='Enable JPC Integration']]/input
+  enJPCintegration: id=has_jpc_integration
+  tags_tab: Tags
+  createTagButton: id=createTagBtn
+  vendorsTab: id=myVendorsButton
+  createVendorBtn: id=createVendorBtn
+  products_tab: id=myProductsButton
+  createProductButton: id=createProductBtn
+  nameInput: xpath=//input[contains(@name, "name")]
+  descInput: xpath=//span[normalize-space(text())='*']/following::textarea
+  labelInput: xpath=//input[contains(@name, "label")]
+  valueInput: xpath=//input[contains(@name, "value")]
+  # typeDropdown: xpath=//div[contains(@data-component-id, "nokia-react-components-dropdown")]/div
+  typeDropdown: xpath=//div[@data-component-id='nokia-react-components-dropdown' and .//div[@data-component-id='nokia-react-components-dropdown-label' and normalize-space(.)='Select item']]
+  productDropdown: xpath=//div[@data-component-id='nokia-react-components-dropdown' and .//div[text()='Select the type of product']]
+  domainDropdown: xpath=//input[@data-component-id='nokia-react-components-multiselectchips-msc-input' and @placeholder='Select the domain']
+  vendorDropdown: xpath=//div[@data-component-id='nokia-react-components-dropdown' and .//div[text()='Select the vendor']]
+  dropdownFirstOption: xpath=//div[@data-component-id='nokia-react-components-dropdown-item0']  
+  selectDropdownInput: xpath=//div[contains(@data-component-id, "nokia-react-components-animateddiv")]/div/div[2]/div
+  selectFirstDomain: xpath=//div[contains(@class, "PopperDiv")]/div/div/div/div[1]
+  submitButton: xpath=//button[contains(@type, "submit")]
+  nameSearch: xpath=(//input[@data-component-id='nokia-table-text-floating-filter-inputactions-input'])[1]
+  ArtifactorynameSearch: xpath=(//input[@data-component-id='nokia-table-text-floating-filter-inputactions-input'])[1]
+  iconButton: xpath=//div[@data-component-id='nokia-react-components-morebutton-iconmenu']//button[1]
+  customerFieldDeleteButton: xpath=//div[@data-component-id='nokia-react-components-morebutton-iconmenu-menu']//span[normalize-space(.)='Delete']
+  projectTemplateDeleteButton: xpath=//div[@data-component-id='nokia-react-components-morebutton-iconmenu-menu']//span[normalize-space(.)='Delete']
+  tabDeleteButton: id=tagDeleteButton
+  tabEditButton: id=tagEditButton
+  # confirmDelete: xpath=//button[contains(@data-component-id, "nokia-react-components-modalalertwarn-okay")]
+  confirmDelete: xpath=//button[@data-component-id='nokia-react-components-modalalertconfirm-okay']
+  artifacts_tab: id=myArtifactsButton
+  createArtifactsButton: id=createArtifactBtn
+  artifactsNameInput: xpath=//input[@placeholder='Enter a name']
+  helmReposInput: xpath=//input[@placeholder='Enter Helm_repos']
+  kindInput: xpath=//div[contains(@data-component-id, "nokia-react-components-dropdown")]/div
+  artifactsAddress: xpath=//input[@placeholder='Enter address']
+  inputArtifactsUsername: xpath=//input[@placeholder='Enter Username']
+  passwordOrToken: xpath=//input[@placeholder='Enter token']
+  imagesRepos: xpath=//input[@placeholder='Enter Images_repos']
+  createButton: xpath=//button[normalize-space()='Create']
+  menuButton: xpath=(//button[@id='artifactMoreButton'])[1]
+  editButton: xpath=//div[contains(text(),'Edit')]
+  saveButton: xpath=//button[normalize-space()='Save']
+  searchResult: xpath=(//span[@class='ag-cell-value']//div)[1]
+  nameVal: xpath=(//div[contains(@class,'ag-cell ag-cell-not-inline-editing')]//div)[1]
+  deleteButton: xpath=//div[normalize-space(text())='Delete']
+  # confirmDelete: xpath=//button[@data-component-id='nokia-react-components-modalalertconfirm-okay']
+  executionEnv: id=Execution Env
+  newExecuteEnvButton: xpath=//div[@data-component-id='nokia-react-components-labeledchipdropdown-chipdropdown-label' and text()='Create Environment']
+  addExecuteEnvButton: xpath=//div[@data-component-id='nokia-react-components-labeledchipdropdown-chipdropdown-item1' and .//div[normalize-space(text())='Docker']]
+  audience: xpath=(//label[text()='Audience']/following-sibling::div)[2]
+  kind: xpath=(//label[text()='Kind']/following-sibling::div)[2]
+  envNameVal: xpath=//label[contains(.,'Name *')]/following::input
+  autienceDropdown: xpath=//div[@data-component-id='nokia-react-components-dropdown-label' and text()='PUBLIC']
+  selectAudience: xpath=//div[contains(@data-component-id, 'nokia-react-components-dropdown-item') and .//div[text()='PRIVATE']]
+  envIPAddress: xpath=//input[@data-component-id='nokia-react-components-inputfield' and @name='address']
+  envPort: xpath=//input[@data-component-id='nokia-react-components-inputfield' and @name='port']
+  artifactory: xpath=(//div[@data-component-id='nokia-react-components-dropdown'])[3]
+  envSelectImage: xpath=//div[text()='Select images']/following-sibling::div
+  selectImageDropdown: xpath=//div[text()='ansible (latest)']/following-sibling::div
+  saveImageButton: xpath=(//button[@data-component-id='nokia-react-components-button']/following-sibling::button)[2]
+  projectName: xpath=(//label[contains(.,'Project *')]/following::input)[1]
+  saveEnv: xpath=//button[normalize-space(text())='Save']
+  envMoreButton: xpath=(//button[@id='envMoreButton'])[1]
+  remote_repository: id=remote_repository
+  createVCSAuthenticationBtn: id=createVCSAuthenticationBtn
+  repoName: xpath=//input[@placeholder='Enter Name']
+  repoUrl: xpath=//input[@placeholder='Enter URL']
+  repositoryType : xpath=(//div[contains(@class,'ActionComponent__ActionComponentDiv')])[2]
+  repositoryTypeDropdown: xpath=(//div[@data-component-id='nokia-react-components-dropdown-item1']//div)[1]
+  repoToken:  xpath=//input[@placeholder='Enter Token']
+  updateButton: xpath=//button[normalize-space(text())='Update']
+  domainDropdownInput: xpath=//input[@data-component-id='nokia-react-components-multiselectchips-msc-input' and @placeholder='Select the domain']
+  domainDropdownConfirm: xpath=//span[normalize-space(text())='IP Networks']
+  productEditButton: id=productEditButton
+  addNewUserBtn: xpath=//button[@name="addNewUserBtn"]
+  grantRoleButton: xpath=//div[normalize-space(text())='Grant role']/ancestor::div[@data-component-id='nokia-react-components-menuitem']
+  UserRoleDropdown: xpath=//div[@data-component-id="nokia-react-components-dropdown"]
+  revokeRoleButton: xpath=//div[normalize-space(text())='Revoke role']/ancestor::div[@data-component-id='nokia-react-components-menuitem']
+  revokeRoleOKBtn: xpath=//button[@data-component-id="nokia-react-components-modalalertwarn-okay"]
+  reasonForAccess: xpath=//textarea[@name="reasonForAccess"]
+  requestAccess: xpath=//button[normalize-space(text())='Request Access']
+  filterNew: xpath=//button[normalize-space(text())='New']
+  filterApproved: xpath=//button[contains(@class, 'approve-btn') and contains(text(), 'Approved')]
+  requestorFilter: xpath=(//input[@type='text' and @data-component-id='nokia-table-text-floating-filter-inputactions-input'])[2]
+  approveAccessButton: xpath=//button[contains(@data-component-id, 'nokia-react-components-iconbutton') and .//*[contains(@style, 'rgb(0, 130, 43)')]]
+  AccessWarnOKBtn: xpath=//button[@data-component-id="nokia-react-components-modalalertwarn-okay"]
+  rejectAccessButton: xpath=//button[contains(@data-component-id, 'nokia-react-components-iconbutton') and .//*[contains(@style, 'rgb(199, 30, 30)')]]
+  rejectReason: xpath=//textarea[@name="rejecttionReason"]
+  UserRoleMoreButton: xpath=(//button[@data-component-id='nokia-react-components-iconbutton'])[1]
+  GrantRoleSaveButton: xpath=//button[@data-component-id='nokia-react-components-button' and text()='Grant']
+  Usermanagement: xpath=//div[@aria-colindex='2']//input[@data-component-id='nokia-table-text-floating-filter-inputactions-input']
+  # RequestProjectButton: xpath=//button[@data-component-id='nokia-react-components-button' and contains(text(), 'Request a Project')]
+  RequestProjectButton: xpath=//button[@data-component-id='nokia-react-components-button' and contains(text(), 'My project requests')]
+  CreateProjectButton: xpath=//button[@data-component-id='nokia-react-components-button' and contains(text(), 'Create Project')]
+  # BackButton: xpath=//button[@id='BackButton']
+  # CreateButton: xpath=//button[@data-component-id='nokia-react-components-button' and @id='addProjectButton']
+  CreateButton: xpath=//div[@data-component-id='nokia-react-components-labeledchipdropdown-chipdropdown']/div[contains(@class, 'DDAnimatedPopper__StyledLabel-sc-') and text()='New Project']
+  createTestCaseTemplateBtn: id=createCustomFieldButton
+  testTempName: xpath=//input[@placeholder="Enter a name"]
+  createTestPlanTemplateBtn: id=createCustomFieldButton
+  GetCurrentRole: xpath=//div[@col-id='nta_roles']//div[contains(@class, 'DefaultCell__CellSpan')]
+  GrantUserRoleDropDown: xpath=(//div[@data-component-id="nokia-react-components-dropdown"])[last()]
+  RoleOKButton: xpath=//button[@data-component-id='nokia-react-components-modalalerterror-okay']
+  RoleErrorMessage: xpath=//div[@data-component-id='nokia-react-components-dialogcontent-container']
+  ExeEnvKindValue: xpath=//div[@data-component-id='nokia-react-components-dropdown' and contains(., 'KUBERNETES')]
+  ExeEnvArtifactory: xpath=//div[@data-component-id='nokia-react-components-dropdown' and .//span[text()='Select Artifactory']]
+  envSelectImages: xpath=//div[contains(@id, 'react-select') and text()='Select images']
+  envSelectItem: xpath=//div[text()='Select item']/following-sibling::div
+  warningText: xpath=//small[@class='text-danger' and contains(., 'Required')]
+  createProductBtn: xpath=//button[@id='createProductBtn' and text()='Create Product'] 
+  createReportTemplateBtn: xpath=//button[@name="addNewTemplateBtn" and text()='New report template']
+  downloadReportTemplateBtn: xpath=//button[text()='Download']  
+  deleteReportTemplateBtn: xpath=//button[text()='Delete']
+  reportTemplateName: xpath=//input[@data-component-id="nokia-react-components-inputfield" and @placeholder="Enter a name"]
+  reportTemplateUpload: xpath=//div[@data-component-id="nokia-react-components-fileuploader"]//input[@type='file']
+  reportTemplateKind: xpath=//label[contains(text(), 'Kind')]/following-sibling::div[@data-component-id="nokia-react-components-dropdown"]
+  reportTemplateType: xpath=//label[@data-component-id="nokia-react-components-label" and contains(.,'Type')]/parent::div/following-sibling::div
+  reportTemplateNameFilter: xpath=//input[@type="text" and @placeholder="Enter name"]
+  deleteConfirmYes: xpath=//button[text()="Yes"]
+  createUserNotificationBtn: xpath=//button[normalize-space()='Create new notification']
+  notificationTitle: xpath=//input[@name='title' and @placeholder='Enter a notification title']
+  notificationMessage: xpath=//div[contains(@class, 'ql-editor')]
+  notficationSubmitBtn: xpath=//button[@id='add-notification']
+  notificationDismissBtn: xpath=//button[@id='dismiss-all-notification']
+  notificationDisableBtn: xpath=//input[@type='checkbox' and @name='enabled']
+  notificationDeleteBtn: xpath=//div[@data-component-id='nokia-react-components-menuitem' and .//span[normalize-space()='Delete']]
+  notificationEditeBtn: xpath=//div[normalize-space()='Edit']
+  notificationDeleteConfirmBtn: xpath=//button[@data-component-id='nokia-react-components-modalalertconfirm-okay']
+  accessRequestToggleBtn: xpath=//input[@data-component-id="nokia-react-components-toggle"]
+
+GenerateTestPlanReport:
+  generateReport: id=reportButton
+  testPlanDropdown: xpath=(//div[@data-component-id='nokia-react-components-dropdown'])[3]
+  testPlanReportFormat: xpath=//span[@class='title']/following-sibling::div[1]
+  documentIdInput: xpath=(//span[normalize-space(text())='Document ID']/following::input)[1]
+  referenceIdInput: xpath=(//span[normalize-space(text())='Reference ID']/following::input)[1]
+  titleInput: xpath=(//span[normalize-space(text())='Title']/following::input)[1]
+  generateButton: xpath=//button[normalize-space(text())='Generate']
+  reportverified: xpath=//h4[contains(.,'Test Project')]
+  templateDropdown: xpath=//span[contains(@class,"title") and text()="Template"]/following-sibling::div[@data-component-id="nokia-react-components-dropdown"]
+  testSessionDropDown: xpath=(//div[@data-component-id='nokia-react-components-dropdown'])[4]
+  includeFile: id=file
+  includeImage: id=image
+  includeMessage: id=message
+
+projectRequrest:
+  closeButton: xpath=//*[@type="reset" and contains(text(), 'Close')]
+  prefixFilter: xpath=(//input[@type='text' and @data-component-id='nokia-table-text-floating-filter-inputactions-input'])[1]
+  projectFilter: xpath=(//input[@type='text' and @data-component-id='nokia-table-text-floating-filter-inputactions-input'])[2]
+  approveButton: xpath=//button[.//*[contains(@class, 'CheckCircleOutlineLtr__NSPSvgIcon')]]
+  rejectButton: xpath=//button[.//*[contains(@class, 'RemoveCircleOutline__NSPSvgIcon')]]
+  confirmButton: xpath=//button[@data-component-id="nokia-react-components-modalalertwarn-okay"]
+  statusApproved: xpath=//button[contains(@class, 'active') and contains(text(), 'Approved')]
+  statusPending: xpath=//button[contains(@class, 'active') and contains(text(), 'Pending')]
+  statusRejected: xpath=//button[contains(@class, 'active') and contains(text(), 'Rejected')]
+  filterApproved: xpath=//button[contains(@class, 'approve-btn') and contains(text(), 'Approved')]
+  filterPending: xpath=//button[contains(@class, 'pending-btn') and contains(text(), 'Pending')]
+  filterRejected: xpath=(//button[contains(@class, 'reject-btn') and contains(text(), 'Rejected')])[1]
+  rejectReason: xpath=//textarea[@name="rejection_reason"]
+  saveButton: xpath=//button[contains(text(), 'Save')]
+
+PrivateProjectAccessRequest:
+  Requestor: xpath=(//input[@data-component-id="nokia-table-text-floating-filter-inputactions-input"])[1]
+  Status: xpath=//div[@data-component-id="nokia-react-components-dropdown"]
+  approveBtn: xpath=//button[.//*[contains(@class, 'CheckCircleOutlineLtr__NSPSvgIcon')]]
+  rejectBtn: xpath=//button[.//*[contains(@class, 'RemoveCircleOutline__NSPSvgIcon')]]
+  SelectUserRole: xpath=(//div[@data-component-id="nokia-react-components-dropdown"])[2]
+  GrantAccessOK: xpath=//button[@data-component-id="nokia-react-components-modalalertwarn-okay"]
+  Project: xpath=(//input[@data-component-id="nokia-table-text-floating-filter-inputactions-input"])[3]
+  rejectionReason: xpath=//textarea[@name="rejecttionReason"]
+
+auditLogPage:
+  projectFilter: xpath=(//input[@type='text' and @data-component-id='nokia-table-text-floating-filter-inputactions-input'])[1]
+  fieldsChangeFilter: xpath=(//input[@type='text' and @data-component-id='nokia-table-text-floating-filter-inputactions-input'])[4]
+  viewDetailIcon: xpath=//div[@title='View Details']//*[local-name()='svg']
+  detailModal: xpath=//div[@data-testid='nokia-react-components-modaldialog']
+  closeModalButton: xpath=//button[@data-component-id='nokia-react-components-button' and contains(@class, 'cancel-btn') and text()='Close']
+  typeFilter: xpath=(//div[@data-component-id='nokia-react-components-dropdown'])[1]
+
+ModalDialog:
+  closeButton: xpath=//div[contains(@class, 'ModalDialog__StyledIconWrapper')]//button[.//*[contains(@class, 'Close__NSPSvgIcon')]]
+  cancelButton: xpath=//button[@data-component-id='nokia-react-components-modalalertwarn-cancel']
+  okayButton: xpath=//button[@data-component-id='nokia-react-components-modalalertwarn-okay']
+
+privateAccessRequest:
+  requestorSearchInput: xpath=(//input[@data-component-id="nokia-table-text-floating-filter-inputactions-input"])[1]
+  viewBtn: xpath=(//button[@data-component-id="nokia-react-components-iconbutton"])[3]
+  yesBtn: xpath=//button[text()="Yes"]
+  approveBtn: xpath=//button[text()="Approve"]
+  rejectBtn: xpath=//button[text()="Reject"]
+  approvedBtn: xpath=//button[text()="approved"]
+  rejectedBtn: xpath=//button[text()="rejected"]
+  closeBtn: xpath=//button[text()="Close"]
+  rejectReasonInput: xpath=//textarea[@name="rejectionReason"]
+
+ImportTCGlobalSearch:
+  searchInput: xpath=//input[@id="globalSearchPageInput"]
+  searchBtn: xpath=//button[@class="search-btn"]
+  importBtn: xpath=//button[text()="Import"]
+  justificationInput: xpath=//label[.//text()[contains(., 'Justification')]] /following::input[@type='text'][1]
+  submitBtn: xpath=//button[text()="Submit"]
+  closeBtn: xpath=//button[text()="Close"]
+  requestorSearchInput: xpath=(//input[@data-component-id="nokia-table-text-floating-filter-inputactions-input"])[1]
+  statusDropdown: xpath=//div[@data-component-id="nokia-react-components-dropdown"]
+  viewBtn: xpath=//button[@data-component-id="nokia-react-components-iconbutton"]
+  selectTcCheckbox: xpath=//div[@ref="eCheckbox"]//input[contains(@class,"ag-input-field-input")]
+  testcaseFilterInput: xpath=(//input[@data-component-id="nokia-table-text-floating-filter-inputactions-input"])[3]
+  confirmBtn: xpath=//button[text()="Confirm"]
+
+ImportTPProject:
+  searchProjectInput: xpath=//input[@id="search-projects"]
+  nextBtn: xpath=//button[text()="Next"]
+  importBtn: xpath=//button[text()="Import Test Plan"]
+  searchTPInput: xpath=//input[@id="search-test-plans"]

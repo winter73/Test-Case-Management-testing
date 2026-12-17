@@ -1,0 +1,17 @@
+Tests/PORTAL-RUNNER-1.robot
+Tests/PORTAL-RUNNER-2.robot
+Tests/PORTAL-INT-1.robot
+Tests/PORTAL-INT-2.robot
+Tests/PORTAL-INT-3.robot
+Tests/PORTAL-INT-4.robot
+Tests/PORTAL-RBAC-1.robot
+Tests/PORTAL-RBAC-3.robot
+Tests/PORTAL-RBAC-4.robot
+Tests/PORTAL-RBAC-5.robot
+Tests/PORTAL-COMP-4.robot
+Tests/SIV-PORTAL-EDIT-PROJ-2.robot
+Tests/SIV-TC-8.robot
+Tests/SIV-PROJ-7.robot
+Tests/SIV-TC-1.robot
+Tests/SIV-TC-3.robot
+Tests/SIV-TP-1.robot

@@ -1,0 +1,5104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuite id="1" name="Tests">
+	<node_order></node_order>
+	<details>Generic Blueprint for SDAN</details>
+	<testsuite id="1" name="Tests">
+		<node_order>1</node_order>
+		<details>bats test suite</details>
+		<testcase internalid="SIV-PROJ-6" name="SIV-PROJ-6">
+			<node_order>1000</node_order>
+			<externalid>6</externalid>
+			<fullexternalid>SIV-PROJ-6</fullexternalid>
+			<version>1</version>
+			<summary>Request project with user role, approve or reject the project request</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Request a customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and reject the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner, check the project request is rejected</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Request a new project</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Login with nta-runner, check the new project is created</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-OPER-4" name="PORTAL-OPER-4">
+			<node_order>1000</node_order>
+			<externalid>4</externalid>
+			<fullexternalid>PORTAL-OPER-4</fullexternalid>
+			<version>1</version>
+			<summary>Create - Delete Test Case Templates</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>login to QA environment as tcms-admin</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>go to settings</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>create test case template using custom fields</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>create test case using this template</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions> check that the new fields are added successully to the new test case.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions> Delete the test case and then the template.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-RUNNER-1" name="PORTAL-RUNNER-1">
+			<node_order>1000</node_order>
+			<externalid>1</externalid>
+			<fullexternalid>PORTAL-RUNNER-1</fullexternalid>
+			<version>1</version>
+			<summary>NTA-Runner - TC_ID order of run</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Requesta customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner, create 3 test cases with URL</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Download test plan package</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>NTA run test case by_tcid</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>NTA upload test result</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-OPER-5" name="PORTAL-OPER-5">
+			<node_order>1000</node_order>
+			<externalid>5</externalid>
+			<fullexternalid>PORTAL-OPER-5</fullexternalid>
+			<version>1</version>
+			<summary>Create - Delete Test Case Templates</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>login to QA environment as tcms-admin</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>go to settings</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>create Test Plan template using custom fields</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions> create Test Plan using this template</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions> check that these fields are added successully to the new Test Plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions> Delete the Test Plan and then the template.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-BENCH-BACKUP-1" name="PORTAL-BENCH-BACKUP-1">
+			<node_order>1000</node_order>
+			<externalid>1</externalid>
+			<fullexternalid>PORTAL-BENCH-BACKUP-1</fullexternalid>
+			<version>1</version>
+			<summary>Backup test bench in yaml as test manager</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Request a private project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner, add user nta-runner2 as test manager</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Create 3 test cases (SATS-1, SATS98, SATS-495),  add the URL of the robot scripts to the test cases.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Create a test bench with an element.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Make changes on this test bench as Test manager (nta-runner2)</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Export the test bench on yaml file as Test manager (nta-runner2)</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>Delete the test bench as Test manager (nta-runner2)</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>9</step_number>
+					<actions>Import the saved bench as Test manager (nta-runner2)</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>10</step_number>
+					<actions>Make a pull package on NTA runner</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>11</step_number>
+					<actions>nta run of the tests</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>12</step_number>
+					<actions>Take a report in docx format for this test session from NTA Runner</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-TC-8" name="SIV-TC-8">
+			<node_order>1000</node_order>
+			<externalid>8</externalid>
+			<fullexternalid>SIV-TC-8</fullexternalid>
+			<version>1</version>
+			<summary>Add version</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Login with admin to QA environment</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Create a customer project with RDP ID 4444 and name _projectxxx</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Import test case from xml, create 3 test cases (SATS-1, SATS98, SATS-495)</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Select one test case to edit. right click add version</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>In test case detail window, select version2 and set active</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Edit test case in summary and add text "version2"</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>Create a Test session and then a Test Run</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>9</step_number>
+					<actions>NTA pull package and run test</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>10</step_number>
+					<actions>Create a report for the last run from runner</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-OPER-8" name="PORTAL-OPER-8">
+			<node_order>1000</node_order>
+			<externalid>8</externalid>
+			<fullexternalid>PORTAL-OPER-8</fullexternalid>
+			<version>1</version>
+			<summary>Create  - Edit - Delete Execution Environment</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Login to QA environment as tcms-admin</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Go to settings</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Create an Execution Environment</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Edit this Execution Environment</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Use this Execution Environment on a remote execition</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions> Delete this Execution Environment</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-OPER-3" name="PORTAL-OPER-3">
+			<node_order>1000</node_order>
+			<externalid>3</externalid>
+			<fullexternalid>PORTAL-OPER-3</fullexternalid>
+			<version>1</version>
+			<summary>Create - Delete Project Templates</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Login to QA environment as tcms-admin</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Go to settings</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Create project template using custom fields</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Create project using this template</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Check that fields are added successully to the new project</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Delete the project and then the template</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-TestBench-1" name="SIV-TestBench-1">
+			<node_order>1000</node_order>
+			<externalid>1</externalid>
+			<fullexternalid>SIV-TestBench-1</fullexternalid>
+			<version>1</version>
+			<summary>Clone test bench</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Request a private project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner, add user nta-runner2 as test manager</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Create 3 test cases (SATS-1, SATS98, SATS-495),  add the URL of the robot scripts to the test cases.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Create a test bench with an element.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Clone this test bench</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Make changes on this test bench as Test manager (nta-runner2)</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>Delete the test bench</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-PROJ-9" name="SIV-PROJ-9">
+			<node_order>1000</node_order>
+			<externalid>9</externalid>
+			<fullexternalid>SIV-PROJ-9</fullexternalid>
+			<version>1</version>
+			<summary>all project for private project</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Request a customer project with RDP ID 4444 and name _project and prefix _pro, update tag=alarms</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner. go all project tab, filter and click project=ACEA-AA</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>check warning message.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>filter and click project=SATS_Remote_ATC, go to test case tab. click first test case for detail.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>filter with tags=alarms, then filter=_projectxxx, click project=_projectxxx</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>import test case from other project=SATS_Remote_ATC</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-INT-4" name="PORTAL-INT-4">
+			<node_order>1000</node_order>
+			<externalid>4</externalid>
+			<fullexternalid>PORTAL-INT-4</fullexternalid>
+			<version>1</version>
+			<summary>NTA-Runner - Random order of run</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Requesta customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner, create 3 test cases with URL</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Download test plan package</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>NTA run test case in random order</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>NTA upload test result</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-PROJ-11" name="SIV-PROJ-11">
+			<node_order>1000</node_order>
+			<externalid>11</externalid>
+			<fullexternalid>SIV-PROJ-11</fullexternalid>
+			<version>1</version>
+			<summary>onboarding BATS e2e test case to tcms</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Request a customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Switch to nta-runner, import BATS test from xml.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK
+Step 5: nta pkg pull plan package from TCMS
+Expected result: OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>NTA run test case with paramter=group</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>NTA upload test results and verify test case run order</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>Create a report for the last run from runner</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-PROJ-1" name="SIV-PROJ-1">
+			<node_order>1000</node_order>
+			<externalid>1</externalid>
+			<fullexternalid>SIV-PROJ-1</fullexternalid>
+			<version>1</version>
+			<summary>dashboard- add/remove/update user</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Requesta customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner, add user nta-runner2 as engineer, add user nta-test as guest</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>import test case from xml, create 3 test cases (SATS-1, SATS98, SATS-495)</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Create a Test session and then a Test Run.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>switch to nta-test and check user can not update project/create test case.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-TP-2" name="SIV-TP-2">
+			<node_order>1000</node_order>
+			<externalid>2</externalid>
+			<fullexternalid>SIV-TP-2</fullexternalid>
+			<version>1</version>
+			<summary>Create milestone in test plan and verify</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Rogin to QA environment with nta-runner credentials</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Request a customer project with RDP ID 4444 and name _projectxxx</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Switch to nta-runner</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Import test case from xml, create 3 test cases (SATS-1, SATS98, SATS-495)</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Create test plan, create milestone with type=execution and number=1</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Create a Test session and then a Test Run</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>NTA pull package and run test</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>9</step_number>
+					<actions>Create a report for the last run from runner</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>10</step_number>
+					<actions>Check the milestone state is achieved</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>11</step_number>
+					<actions>Check passed counter in testplan in dashboard page</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>12</step_number>
+					<actions>Delete the milestone</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-INT-3" name="PORTAL-INT-3">
+			<node_order>1000</node_order>
+			<externalid>3</externalid>
+			<fullexternalid>PORTAL-INT-3</fullexternalid>
+			<version>1</version>
+			<summary>NTA-Runner - Manifest order of run</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Requesta customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner, create 3 test cases with URL</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Download test plan package</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>NTA run test case in manifest order</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>NTA upload test result</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-TC-5" name="SIV-TC-5">
+			<node_order>1000</node_order>
+			<externalid>5</externalid>
+			<fullexternalid>SIV-TC-5</fullexternalid>
+			<version>1</version>
+			<summary>Add test suite, copy test case, delete test case and test suite</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Request a customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner, create milestone with type=execution and number=1</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Import test case from xml, create 3 test cases (SATS-1, SATS98, SATS-495)</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Add new test suite</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Copy one test case to this new suite, by right click and select copy test case within project</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Report Step 6 to copy two more test cases</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>Delete one test case by right click this case</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>9</step_number>
+					<actions>Delete multiple test case by right click the root node.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>10</step_number>
+					<actions>Delete one suite.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-RUN-4" name="SIV-RUN-4">
+			<node_order>1000</node_order>
+			<externalid>4</externalid>
+			<fullexternalid>SIV-RUN-4</fullexternalid>
+			<version>1</version>
+			<summary>check html report with customer project report with table, image, and attchment</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Requesta customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Add user nta-runner2 as engineer</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Login with nta-runner2, Import 3 test cases from xml file with url for robot file</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Download test plan in TCMS</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Manually run of the tests</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>Manually update test result in TCMS, add logs part with image, text and file.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>9</step_number>
+					<actions>Take a report in html format for this test session from TCMS.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>10</step_number>
+					<actions>Switch to nta-runner for project deletion.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-TC-3" name="SIV-TC-3">
+			<node_order>1000</node_order>
+			<externalid>3</externalid>
+			<fullexternalid>SIV-TC-3</fullexternalid>
+			<version>1</version>
+			<summary>Copy/move test case with right click</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Login to QA environment with nta-runner credentials</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Request a customer project with RDP ID 4444 and name _project_xxx</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Switch to admin user , approve this request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Switch to nta-runner, create milestone with type=execution and number=1</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Import test case from xml, create 3 test cases (SATS-1, SATS98, SATS-495)</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Add new test suite</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Move one test case to suite, by drag and drop</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>Move one test case to root node, by drag and drop</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>9</step_number>
+					<actions>Move Test Case to the new suite</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-GRBAC-3" name="PORTAL-GRBAC-3">
+			<node_order>1000</node_order>
+			<externalid>3</externalid>
+			<fullexternalid>PORTAL-GRBAC-3</fullexternalid>
+			<version>1</version>
+			<summary>Project Creation as Superuser</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>login to QA environment with my (Superuser) credentials</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Go to settings - user management</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Give Superuser role to nta-runner</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Logout and login with nta-runner</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Check that the button create project is availlable</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>   Create a project</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Project should be created</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-TP-1" name="SIV-TP-1">
+			<node_order>1000</node_order>
+			<externalid>1</externalid>
+			<fullexternalid>SIV-TP-1</fullexternalid>
+			<version>1</version>
+			<summary>import and clone a test plan</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Switch to nta-runner3 and import project from xml, add nta-runner as test manager</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to nta-runner, open the created project and import test cases from xml.</actions>
+					<expectedresults>OK
+Step 3: import test plan from xml, verify the warning.
+Expected result: OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Check all test case are imported from XML.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Clone this test plan. verify case in test plan kept.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Switch to nta-runner3, delete project.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-TC-9" name="SIV-TC-9">
+			<node_order>1000</node_order>
+			<externalid>9</externalid>
+			<fullexternalid>SIV-TC-9</fullexternalid>
+			<version>1</version>
+			<summary>Create case from origin</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Request a customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner, create test case, Origin=SATS_remote-2, select version, sync, create</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Create 2 other cases from origin = SATS_remote-3, SATS_remote-4</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>NTA pull package and run test</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Create a report for the last run from runner</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions> Check the report has correct format</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-COMP-2" name="PORTAL-COMP-2">
+			<node_order>1000</node_order>
+			<externalid>2</externalid>
+			<fullexternalid>PORTAL-COMP-2</fullexternalid>
+			<version>1</version>
+			<summary>Run Tests on Windows (wsl)</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Requesta customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner, add 3 test cases from another project</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Download test plan package from NTA runner</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>10. NTA run test case on wsl</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>NTA upload test results</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>Generate a report</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-OPER-2" name="PORTAL-OPER-2">
+			<node_order>1000</node_order>
+			<externalid>2</externalid>
+			<fullexternalid>PORTAL-OPER-2</fullexternalid>
+			<version>1</version>
+			<summary>Create - Delete Custom Fields</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>login to QA environment as tcms-admin</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>go to settings</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>create custom fields</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>delete custom fields</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-TC-6" name="SIV-TC-6">
+			<node_order>1000</node_order>
+			<externalid>6</externalid>
+			<fullexternalid>SIV-TC-6</fullexternalid>
+			<version>1</version>
+			<summary>Import test case from xml with over 500 test cases</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Login to QA environment</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Create a customer project with RDP ID 4444 and name _projectxxx</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Import test case from xml, with over 500 test cases.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-INT-2" name="PORTAL-INT-2">
+			<node_order>1000</node_order>
+			<externalid>2</externalid>
+			<fullexternalid>PORTAL-INT-2</fullexternalid>
+			<version>1</version>
+			<summary>Manual Run and Report as Owner Wsl - remove test case from test plan</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Requesta customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner, create 3 test cases and add robot scripts to the test cases</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Create test session and test run</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Manually update test result in TCMS</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Take a report in docx format for this test session from TCMS.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>Remove test case from test plan, check that automatically removed the test case from test session.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>9</step_number>
+					<actions>Test execution related to that test case should be deleted.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-PROJ-7" name="SIV-PROJ-7">
+			<node_order>1000</node_order>
+			<externalid>7</externalid>
+			<fullexternalid>SIV-PROJ-7</fullexternalid>
+			<version>1</version>
+			<summary>Edit project</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Request a customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner, add nta-runner2 as guest</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Edit project to add tag, add domain, add picture in summary</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-OPER-6" name="PORTAL-OPER-6">
+			<node_order>1000</node_order>
+			<externalid>6</externalid>
+			<fullexternalid>PORTAL-OPER-6</fullexternalid>
+			<version>1</version>
+			<summary>Create - Edit - Delete Product</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>login to QA environment as tcms-admin</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>go to settings</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>create a new Product</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Edit this Product</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions> Create test Bench and use this Product</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-OPER-7" name="PORTAL-OPER-7">
+			<node_order>1000</node_order>
+			<externalid>7</externalid>
+			<fullexternalid>PORTAL-OPER-7</fullexternalid>
+			<version>1</version>
+			<summary>Create - Edit - Delete Artifactory</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>login to QA environment as tcms-admin</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>go to settings</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>create an Artifactory</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Edit this Artifactory</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Use this artifactory on a remote execition</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions> Delete this Artifactory</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-COMP-1" name="PORTAL-COMP-1">
+			<node_order>1000</node_order>
+			<externalid>1</externalid>
+			<fullexternalid>PORTAL-COMP-1</fullexternalid>
+			<version>1</version>
+			<summary>Run Tests on VM</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Requesta customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner, add 3 test cases from another project</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Download test plan package from NTA runner</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>NTA run test case on VM</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>NTA upload test results</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>Generate a report</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-COMP-4" name="PORTAL-COMP-4">
+			<node_order>1000</node_order>
+			<externalid>4</externalid>
+			<fullexternalid>PORTAL-COMP-4</fullexternalid>
+			<version>1</version>
+			<summary>Run Tests on VM - delete test cases from test plan</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Login with admin user and create a project</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Import 3 test cases from xml file with url for robot file</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Download test plan package</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>NTA run test case on VM</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>NTA upload test results</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Generate a report</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>Delete the test case from test plan page. Then verify the related test plan and test session</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-TC-2" name="SIV-TC-2">
+			<node_order>1000</node_order>
+			<externalid>2</externalid>
+			<fullexternalid>SIV-TC-2</fullexternalid>
+			<version>1</version>
+			<summary>Search Test case, check result and counter</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>login to QA environment</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Create a project</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Import test cases from other project =Vz-IBSF</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Verify all test cases imported successfully</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Search "Policy", check result=10</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Clear the search, check reult=550</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-RBAC-2" name="PORTAL-RBAC-2">
+			<node_order>1000</node_order>
+			<externalid>2</externalid>
+			<fullexternalid>PORTAL-RBAC-2</fullexternalid>
+			<version>1</version>
+			<summary>Manual Run and Report as Manager</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Requesta customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Add user nta-runner2 as Test manager</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Login with nta-runner, create 3 test cases and add robot scripts to the test cases</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Create a Test session and then a Test Run</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Make a pull package on NTA runner</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>Manually update test result in TCMS</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>9</step_number>
+					<actions>Take a report in html format for this test session from TCMS</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-GRBAC-5" name="PORTAL-GRBAC-5">
+			<node_order>1000</node_order>
+			<externalid>5</externalid>
+			<fullexternalid>PORTAL-GRBAC-5</fullexternalid>
+			<version>1</version>
+			<summary>Project creation - with the same name from 2 different users</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>login to QA environment with my (Superuser) credentials</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Go to settings - user management</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Give user role to nta-runner user</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Give user role to nta-runner2</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Logout and login with nta-runner</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Check that the button create project is not availlable, only the request project button</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Request a project creation with name 1project1</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>Check that the requested project is shown on the requested projects</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>9</step_number>
+					<actions>Logout and login with nta-runner2</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>10</step_number>
+					<actions>Request a project creation with name 1project1</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>11</step_number>
+					<actions>An admin should not be able to accept the two project creation becuse of the same name</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-TestBench-2" name="SIV-TestBench-2">
+			<node_order>1000</node_order>
+			<externalid>2</externalid>
+			<fullexternalid>SIV-TestBench-2</fullexternalid>
+			<version>1</version>
+			<summary>Add test bench in test plan</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Request a provate project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner, add user nta-runner2 as test manager</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Create 3 test cases (SATS-1, SATS98, SATS-495),  add the URL of the robot scripts to the test cases.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Create a test bench with an element.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Add test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Add test bench into test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>Make changes on this test bench as Test manager (nta-runner2)</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>9</step_number>
+					<actions>Delete the test bench</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-PROJ-2" name="SIV-PROJ-2">
+			<node_order>1000</node_order>
+			<externalid>2</externalid>
+			<fullexternalid>SIV-PROJ-2</fullexternalid>
+			<version>1</version>
+			<summary>Dashboard- add milestone</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Login to QA environment with nta-runner credentials</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Request a customer project with RDP ID 4444 and name _project_xxx</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Switch to admin user , approve this request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Switch to nta-runner, create milestone with type=testcase and number=1</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Import test case from xml, create 3 test cases (SATS-1, SATS98, SATS-495)</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Create a Test session and then a Test Run</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>NTA pull package and run test</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>9</step_number>
+					<actions>Create a report for the last run from runner</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>10</step_number>
+					<actions>Check the milestone state is achieved</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-PROJ-3" name="SIV-PROJ-3">
+			<node_order>1000</node_order>
+			<externalid>3</externalid>
+			<fullexternalid>SIV-PROJ-3</fullexternalid>
+			<version>1</version>
+			<summary>Dashboard- add milestone</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Login to QA environment with nta-runner credentials</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Request a customer project with RDP ID 4444 and name _project_xxx</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Switch to admin user , approve this request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Switch to nta-runner, create milestone with type=execution and number=1</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Import test case from xml, create 3 test cases (SATS-1, SATS98, SATS-495)</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Create a Test session and then a Test Run</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>NTA pull package and run test</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>9</step_number>
+					<actions>Create a report for the last run from runner</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>10</step_number>
+					<actions>Check the milestone state is achieved</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-RBAC-3" name="PORTAL-RBAC-3">
+			<node_order>1000</node_order>
+			<externalid>3</externalid>
+			<fullexternalid>PORTAL-RBAC-3</fullexternalid>
+			<version>1</version>
+			<summary>Remote Execution as Engineer</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Requesta customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner, import 1 test from other project with url</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Create a Test session and then a Test Run</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Create a remote session use docker env</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Run the test cases from Remote execution</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>Take a report in html format for this test session from TCMS</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-OPER-1" name="PORTAL-OPER-1">
+			<node_order>1000</node_order>
+			<externalid>1</externalid>
+			<fullexternalid>PORTAL-OPER-1</fullexternalid>
+			<version>1</version>
+			<summary>Create/Edit/Delete TAGS</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>login to QA environment as tcms-admin</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>go to settings</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>CRUD the objects under test</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-PROJ-8" name="SIV-PROJ-8">
+			<node_order>1000</node_order>
+			<externalid>8</externalid>
+			<fullexternalid>SIV-PROJ-8</fullexternalid>
+			<version>1</version>
+			<summary>Change project state=block, archieve project</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Request a customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner, create milestone with type=execution and number=1</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Import test case from xml, create 3 test cases (SATS-1, SATS98, SATS-495)</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions> Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Change project state to blocked, check color</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Archieve project, check project appear in archieve project</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-COMP-3" name="PORTAL-COMP-3">
+			<node_order>1000</node_order>
+			<externalid>3</externalid>
+			<fullexternalid>PORTAL-COMP-3</fullexternalid>
+			<version>1</version>
+			<summary>Run Tests on Windows (wsl) as Admin</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Login with admin user and create a project</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Import 1 test from xml file with url for robot file</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Download test plan package</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>NTA run test case on wsl</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>NTA upload test results</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Generate a report</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-RUNNER-2" name="PORTAL-RUNNER-2">
+			<node_order>1000</node_order>
+			<externalid>2</externalid>
+			<fullexternalid>PORTAL-RUNNER-2</fullexternalid>
+			<version>1</version>
+			<summary>NTA-Runner - Run testcases in Parallel</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Requesta customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner, create 3 test cases with URL</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Download test plan package</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>NTA run test case --exec-mode parallel</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>NTA upload test result</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-OPER-10" name="PORTAL-OPER-10">
+			<node_order>1000</node_order>
+			<externalid>10</externalid>
+			<fullexternalid>PORTAL-OPER-10</fullexternalid>
+			<version>1</version>
+			<summary>Create - Edit - Delete user role</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>login to QA environment as tcms-admin</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>go to settings</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>create an User Role</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Grant this user role</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Revoke this user role</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-TC-7" name="SIV-TC-7">
+			<node_order>1000</node_order>
+			<externalid>7</externalid>
+			<fullexternalid>SIV-TC-7</fullexternalid>
+			<version>1</version>
+			<summary>Import test case from other project with over 500 test cases</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Login to QA environment</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Create a customer project with RDP ID 4444 and name _projectxxx</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Import test case from xml, with over 500 test cases.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-RUN-3" name="SIV-RUN-3">
+			<node_order>1000</node_order>
+			<externalid>3</externalid>
+			<fullexternalid>SIV-RUN-3</fullexternalid>
+			<version>1</version>
+			<summary>Variable map</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Request a customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner, create 1 test case and add robot script to the test case</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>in test case page, create variable map for test case 1,with below info: 
+ { 
+     "test_var_1": "Hello, Robot Framework?", 
+     "expected_var_1": "Hello, Robot Framework!", 
+     "expected_var_2": "Hello, Robot Framework!!" 
+ }</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Create a Test session and then a Test Run.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>create a remote session, select variable map.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>Run the test cases from Remote execution, verify test case failed</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>9</step_number>
+					<actions>Take a report in docx format for this test session.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-BENCH-BACKUP-3" name="PORTAL-BENCH-BACKUP-3">
+			<node_order>1000</node_order>
+			<externalid>3</externalid>
+			<fullexternalid>PORTAL-BENCH-BACKUP-3</fullexternalid>
+			<version>1</version>
+			<summary>Backup test bench in json as test manager</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Request a private project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner, add user nta-runner2 as test manager</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Create 3 test cases (SATS-1, SATS98, SATS-495),  add the URL of the robot scripts to the test cases.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Create a test bench with an element.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Make changes on this test bench as Test manager (nta-runner2)</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Export the test bench on json file as Test manager (nta-runner2)</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>Delete the test bench as Test manager (nta-runner2)</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>9</step_number>
+					<actions>Import the saved bench as Test manager (nta-runner2)</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>10</step_number>
+					<actions>Make a pull package on NTA runner</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>11</step_number>
+					<actions>nta run of the tests</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>12</step_number>
+					<actions>Take a report in docx format for this test session from NTA TCMS</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-RUN-1" name="SIV-RUN-1">
+			<node_order>1000</node_order>
+			<externalid>1</externalid>
+			<fullexternalid>SIV-RUN-1</fullexternalid>
+			<version>1</version>
+			<summary>license external internal</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Requesta customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner, create 3 test cases with robot scripts</actions>
+					<expectedresults>OK
+Step 4:  import 1 test from xml with url for robot case
+Expected result: OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Create a test session and then a test run</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Create a remote session with c8s external license.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Run the test cases from Remote execution</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>Take a report in docx format for this test session.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-GRBAC-8" name="PORTAL-GRBAC-8">
+			<node_order>1000</node_order>
+			<externalid>8</externalid>
+			<fullexternalid>PORTAL-GRBAC-8</fullexternalid>
+			<version>1</version>
+			<summary>Project creation - Project prefix is already existed</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>login to QA environment with my (Superuser) credentials</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Go to settings - user management</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Give user role to nta-runner user</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Logout and login with nta-runner</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Check that the button create project is not availlable, only the request project button</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Request a project creation with name prefix 1 project 1 (which is already existed as project prefix)</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Check that the requested project is shown on the requested projects</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>Fail to submit the request due to prefix already in use</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-TC-1" name="SIV-TC-1">
+			<node_order>1000</node_order>
+			<externalid>1</externalid>
+			<fullexternalid>SIV-TC-1</fullexternalid>
+			<version>1</version>
+			<summary>Search Test case, check result and counter</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>login to QA environment</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Create a project</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Import test suite from other project =Vz-IBSF</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Verify all test Suite imported successfully</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Search "Policy", check result=10</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Clear the search, check reult=550</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-RUN-2" name="SIV-RUN-2">
+			<node_order>1000</node_order>
+			<externalid>2</externalid>
+			<fullexternalid>SIV-RUN-2</fullexternalid>
+			<version>1</version>
+			<summary>Variable map</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Request a customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner, create 2 test cases and add robot scripts to the test cases</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>in test case page, create variable map for test case 1,with below info: 
+ { 
+     "test_var_1": "Hello, Robot Framework?", 
+     "expected_var_1": "Hello, Robot Framework!", 
+     "expected_var_2": "Hello, Robot Framework!!" 
+ }</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>click variable map list, edit this map. add another test case. 
+ { 
+     "test_var_1": "Hello, Robot Framework?", 
+     "expected_var_1": "Hello, Robot Framework!", 
+     "expected_var_2": "Hello, Robot Framework!!" 
+ }</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Delete this variable map</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-PROJ-4" name="SIV-PROJ-4">
+			<node_order>1000</node_order>
+			<externalid>4</externalid>
+			<fullexternalid>SIV-PROJ-4</fullexternalid>
+			<version>1</version>
+			<summary>create milestone and verify .check counters in dashboard for test cases</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Login to QA environment with nta-runner credentials</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Request a customer project with RDP ID 4444 and name _project_xxx</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Switch to admin user , approve this request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Switch to nta-runner, create milestone with expection type=percentage  and number=1</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Import test case from xml, create 3 test cases (SATS-1, SATS98, SATS-495)</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Create a Test session and then a Test Run</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>NTA pull package and run test</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>9</step_number>
+					<actions>Create a report for the last run from runner</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>10</step_number>
+					<actions>Check the milestone state is achieved</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>11</step_number>
+					<actions>Delete the milestone</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-OPER-11" name="PORTAL-OPER-11">
+			<node_order>1000</node_order>
+			<externalid>11</externalid>
+			<fullexternalid>PORTAL-OPER-11</fullexternalid>
+			<version>1</version>
+			<summary>Review Approve/reject access request</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>login to QA environment as tcms-admin</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>go to settings</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>create an Artifactory</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Edit this Artifactory</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Use this artifactory on a remote execition</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions> Delete this Artifactory</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-OPER-9" name="PORTAL-OPER-9">
+			<node_order>1000</node_order>
+			<externalid>9</externalid>
+			<fullexternalid>PORTAL-OPER-9</fullexternalid>
+			<version>1</version>
+			<summary>Create - Edit - Delete Remote Repository</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>login to QA environment as tcms-admin</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>go to settings</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Create a Remote Repository</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Edit this Remote Repository</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Create a new project with this remote repository</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Delete this Remote Repository</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-PROJ-10" name="SIV-PROJ-10">
+			<node_order>1000</node_order>
+			<externalid>10</externalid>
+			<fullexternalid>SIV-PROJ-10</fullexternalid>
+			<version>1</version>
+			<summary>add RDP in private project, add RDP in test plan, then change it to other RDP.</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Requesta customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner, import test case from xml, create 3 test cases (SATS-1, SATS98, SATS-495)</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Create test plan, add RDPID=4444</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Update RDPID to 4000. check error</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-COMP-6" name="PORTAL-COMP-6">
+			<node_order>1000</node_order>
+			<externalid>6</externalid>
+			<fullexternalid>PORTAL-COMP-6</fullexternalid>
+			<version>1</version>
+			<summary>Run Tests on Windows (wsl) - create and check milestone</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Login with admin user and create a project</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Import 1 test from xml file with url for robot file</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Add Milestone/Users with 1 case pass</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Download test plan package</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>NTA run test case on wsl</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>NTA upload test results</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>Generate a report</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>9</step_number>
+					<actions>Check the milestone state</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-RBAC-1" name="PORTAL-RBAC-1">
+			<node_order>1000</node_order>
+			<externalid>1</externalid>
+			<fullexternalid>PORTAL-RBAC-1</fullexternalid>
+			<version>1</version>
+			<summary>Manual Run and Report as Engineer</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Requesta customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Add user nta-runner2 as engineer</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Login with nta-runner, create 3 test cases and add robot scripts to the test cases</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Download test plan in TCMS</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Manually run of the tests</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>Manually update test result in TCMS</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>9</step_number>
+					<actions>Take a report in html format for this test session from TCMS.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-COMP-5" name="PORTAL-COMP-5">
+			<node_order>1000</node_order>
+			<externalid>5</externalid>
+			<fullexternalid>PORTAL-COMP-5</fullexternalid>
+			<version>1</version>
+			<summary>Run Tests on Windows (wsl) - create and check milestone</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Login with admin user and create a project</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Import 1 test from xml file with url for robot file</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Add Milestone/Users with 1 case pass</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Download test plan package</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>NTA run test case on wsl</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>NTA upload test results</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>Generate a report</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>9</step_number>
+					<actions>Check the milestone state</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-INT-1" name="PORTAL-INT-1">
+			<node_order>1000</node_order>
+			<externalid>1</externalid>
+			<fullexternalid>PORTAL-INT-1</fullexternalid>
+			<version>1</version>
+			<summary>Manual Run and Report as Owner Wsl</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Requesta customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner, create 3 test cases and add robot scripts to the test cases</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Create test session and test run</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Manually update test result in TCMS</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-GRBAC-2" name="PORTAL-GRBAC-2">
+			<node_order>1000</node_order>
+			<externalid>2</externalid>
+			<fullexternalid>PORTAL-GRBAC-2</fullexternalid>
+			<version>1</version>
+			<summary>Project Rejection as User</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>login to QA environment with my (Superuser) credentials</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Go to settings - user management</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Give user role to nta-runner user</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Logout and login with nta-runner</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Check that the button create project is not availlable, only the request project button</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Request a project creation</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Check that the requested project is shown on the requested projects</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>An admin reject the project creation</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-RBAC-4" name="PORTAL-RBAC-4">
+			<node_order>1000</node_order>
+			<externalid>4</externalid>
+			<fullexternalid>PORTAL-RBAC-4</fullexternalid>
+			<version>1</version>
+			<summary>Remote Execution as Test Manager</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Requesta customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner, import test cases from other project =Vz-IBSF</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Verify all test case imported successfully</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-TP-3" name="SIV-TP-3">
+			<node_order>1000</node_order>
+			<externalid>3</externalid>
+			<fullexternalid>SIV-TP-3</fullexternalid>
+			<version>1</version>
+			<summary>Create milestone in test plan and verify .check counters in dashboard for test cases</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Rogin to QA environment with nta-runner credentials</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Request a customer project with RDP ID 4444 and name _projectxxx</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Switch to nta-runner</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Import test case from xml, create 3 test cases (SATS-1, SATS98, SATS-495)</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Create test plan, create milestone with type=testcase, percentage=20%</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Create a Test session and then a Test Run</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>NTA pull package and run test</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>9</step_number>
+					<actions>Create a report for the last run from runner</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>10</step_number>
+					<actions>Check the milestone state is achieved</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>11</step_number>
+					<actions>Check passed counter in testplan in dashboard page</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>12</step_number>
+					<actions>Delete the milestone</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-RUN-5" name="SIV-RUN-5">
+			<node_order>1000</node_order>
+			<externalid>5</externalid>
+			<fullexternalid>SIV-RUN-5</fullexternalid>
+			<version>1</version>
+			<summary>Check DOCX report with customer project report with table, image, and attchment</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Requesta customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Add user nta-runner2 as engineer</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Login with nta-runner2, Import 3 test cases from xml file with url for robot file</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Download test plan in TCMS</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Manually run of the tests</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>Manually update test result in TCMS, add logs part with image, text and file.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>9</step_number>
+					<actions>Take a report in html format for this test session from TCMS.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>10</step_number>
+					<actions>Switch to nta-runner for project deletion.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-PROJ-5" name="SIV-PROJ-5">
+			<node_order>1000</node_order>
+			<externalid>5</externalid>
+			<fullexternalid>SIV-PROJ-5</fullexternalid>
+			<version>1</version>
+			<summary>dashboard- ad/remove/update user</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Requesta customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner, add user nta-runner2 as guest.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>import test case from xml, create 3 test cases (SATS-1, SATS98, SATS-495)</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Create a Test session and then a Test Run.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>switch to project SATS_remote, check tab is in execution then go to dashboard.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>switch to project just created, check tab is in dashboard, then go to test case, open one test case detail page.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>9</step_number>
+					<actions>switch to project SATS_remote, check tab is in test case, then go to test plan.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>10</step_number>
+					<actions>switch to project just created, check tab is in test plan.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="PORTAL-RBAC-5" name="PORTAL-RBAC-5">
+			<node_order>1000</node_order>
+			<externalid>5</externalid>
+			<fullexternalid>PORTAL-RBAC-5</fullexternalid>
+			<version>1</version>
+			<summary>Remote Execution As Owner</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>Requesta customer project with RDP ID 4444 and name _project and prefix _pro</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Switch to admin user and approve the request</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Login with nta-runner, create 3 test cases with robot scripts</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Create a test session and then a test run</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Create a remote session with c8s env license</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Run the test cases from Remote execution</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>Take a report in docx format for this test session.</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SIV-TC-4" name="SIV-TC-4">
+			<node_order>1000</node_order>
+			<externalid>4</externalid>
+			<fullexternalid>SIV-TC-4</fullexternalid>
+			<version>1</version>
+			<summary>Add image, table, headings in test case summary</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>login with admin to QA environment</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>2</step_number>
+					<actions>Create a customer project with RDP ID 4444 and name _projectxxx</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>3</step_number>
+					<actions>Import test case from xml, create 3 test cases (SATS-1, SATS98, SATS-495)</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>4</step_number>
+					<actions>Import 1 test case with table, image, bullet</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>5</step_number>
+					<actions>Create test plan</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>6</step_number>
+					<actions>Nta pull package and run test</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>7</step_number>
+					<actions>Create a report for the last run from runner</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+				<step>
+					<step_number>8</step_number>
+					<actions>Check the report has correct format</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+	</testsuite>
+</testsuite>

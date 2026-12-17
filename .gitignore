@@ -1,0 +1,14 @@
+.env
+Common/__pycache__/*
+Report/
+logs/
+__pycache__/
+log.html
+output.xml
+report.html
+*selenium-screenshot*
+.vscode
+geckodriver*.log
+*.log
+.pabot*
+pabot_results/

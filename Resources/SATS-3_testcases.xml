@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuite id="1" name="SATS">
+	<node_order>0</node_order>
+	<details>Generic Blueprint for SDAN</details>
+	<testsuite id="1" name="SATS">
+		<node_order>1</node_order>
+		<details>bats test suite</details>
+		<testcase internalid="SH-17" name="sats_1_cpu_utilization">
+			<node_order>1000</node_order>
+			<externalid>1</externalid>
+			<fullexternalid>SH-1</fullexternalid>
+			<version>1</version>
+			<summary>This test intends to see if current system CPU utilization is below 90%.</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>&lt;p&gt;This test intends to see if current system CPU utilization is below 90%.&lt;/p&gt;
+</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>RobotFile</name>
+					<value>https://gitlabe2.ext.net.nokia.com/zhengwj/barclay_test/-/raw/main/sats_1_cpu_utilization.robot</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name><![CDATA[Est.Manual Execution Time]]></name>
+					<value><![CDATA[10]]></value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SH-18" name="sats_495_router_uptime">
+			<node_order>1000</node_order>
+			<externalid>2</externalid>
+			<fullexternalid>SH-2</fullexternalid>
+			<version>1</version>
+			<summary>Verify that the LT card can be reset remotely from Altiplano.</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>&lt;p&gt;test Steps.&lt;/p&gt;
+</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>RobotFile</name>
+					<value>https://gitlabe2.ext.net.nokia.com/zhengwj/barclay_test/-/raw/main/sats_495_router_uptime.robot</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name><![CDATA[Est.Manual Execution Time]]></name>
+					<value><![CDATA[10]]></value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+		<testcase internalid="SH-19" name="sats_98_software_version_check">
+			<node_order>1000</node_order>
+			<externalid>3</externalid>
+			<fullexternalid>SH-3</fullexternalid>
+			<version>1</version>
+			<summary>This test case has been designed to verify that proper software version has been deployed on the device.</summary>
+			<preconditions></preconditions>
+			<execution_type>2</execution_type>
+			<importance>3</importance>
+			<estimated_exec_duration>5</estimated_exec_duration>
+			<status>1</status>
+			<is_open>1</is_open>
+			<active>1</active>
+			<steps>
+				<step>
+					<step_number>1</step_number>
+					<actions>&lt;p&gt;This test case has been designed to verify that proper software version has been deployed on the device.&lt;/p&gt;
+</actions>
+					<expectedresults>OK</expectedresults>
+					<execution_type>2</execution_type>
+				</step>
+			</steps>
+			<custom_fields>
+				<custom_field>
+					<name>Complexity</name>
+					<value>medium</value>
+				</custom_field>
+				<custom_field>
+					<name>StdTcId</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name>RobotFile</name>
+					<value>https://gitlabe2.ext.net.nokia.com/zhengwj/barclay_test/-/raw/main/sats_98_software_version_check.robot</value>
+				</custom_field>
+				<custom_field>
+					<name>cbx</name>
+					<value>test</value>
+				</custom_field>
+				<custom_field>
+					<name><![CDATA[Est.Manual Execution Time]]></name>
+					<value><![CDATA[10]]></value>
+				</custom_field>
+				<custom_field>
+					<name>inputcfield</name>
+					<value>test</value>
+				</custom_field>
+			</custom_fields>
+		</testcase>
+	</testsuite>
+</testsuite>

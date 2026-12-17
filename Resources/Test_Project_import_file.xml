@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite id="" name="" >
+<node_order><![CDATA[]]></node_order>
+<details><![CDATA[]]></details> 
+<testsuite id="2" name="suite 1" >
+<node_order><![CDATA[1]]></node_order>
+<details><![CDATA[<p>suite 1</p>
+]]></details> 
+<testsuite id="27" name="suite 1-1" >
+<node_order><![CDATA[1]]></node_order>
+<details><![CDATA[<p>suite 1-1</p>
+]]></details> 
+
+<testcase internalid="28" name="Test case TL 7">
+	<node_order><![CDATA[1000]]></node_order>
+	<externalid><![CDATA[7]]></externalid>
+	<fullexternalid><![CDATA[TL1-7]]></fullexternalid>
+	<version><![CDATA[2]]></version>
+	<summary><![CDATA[<p>Test case TL 7Test case TL 7Test case TL 7Test case TL 7Test case TL 7Test case TL 7Test case TL 7</p>
+]]></summary>
+	<preconditions><![CDATA[<p>Preconditions Test case TL 7Preconditions Test case TL 7Preconditions Test case TL 7Preconditions Test case TL 7Preconditions Test case TL 7Preconditions Test case TL 7Preconditions Test case TL 7Preconditions Test case TL 7Preconditions Test case TL 7Preconditions Test case TL 7Preconditions Test case TL 7Preconditions Test case TL 7Preconditions Test case TL 7Preconditions Test case TL 7</p>
+]]></preconditions>
+	<execution_type><![CDATA[1]]></execution_type>
+	<importance><![CDATA[3]]></importance>
+	<estimated_exec_duration>3.20</estimated_exec_duration>
+	<status>1</status>
+	<is_open>1</is_open>
+	<active>1</active>
+
+<custom_fields>
+			<custom_field>
+			<name><![CDATA[Complexity]]></name>
+			<value><![CDATA[low]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[StdTcId]]></name>
+			<value><![CDATA[]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[RobotFile]]></name>
+			<value><![CDATA[]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[cbx]]></name>
+			<value><![CDATA[2]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[inputcfield]]></name>
+			<value><![CDATA[ddfff]]></value>
+			</custom_field>
+		</custom_fields>
+</testcase>
+</testsuite>
+<testcase internalid="3" name="Test case TL 1">
+	<node_order><![CDATA[1000]]></node_order>
+	<externalid><![CDATA[1]]></externalid>
+	<fullexternalid><![CDATA[TL1-1]]></fullexternalid>
+	<version><![CDATA[2]]></version>
+	<summary><![CDATA[<p>Test case TL 1</p>
+]]></summary>
+	<preconditions><![CDATA[<p>Preconditions TL 1</p>
+]]></preconditions>
+	<execution_type><![CDATA[2]]></execution_type>
+	<importance><![CDATA[2]]></importance>
+	<estimated_exec_duration></estimated_exec_duration>
+	<status>1</status>
+	<is_open>1</is_open>
+	<active>1</active>
+<steps>
+<step>
+	<step_number><![CDATA[1]]></step_number>
+	<actions><![CDATA[<p>step TL 1</p>
+]]></actions>
+	<expectedresults><![CDATA[<p>result TL 1</p>
+]]></expectedresults>
+	<execution_type><![CDATA[2]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[2]]></step_number>
+	<actions><![CDATA[<p>step TL 2</p>
+]]></actions>
+	<expectedresults><![CDATA[<p>result TL 2</p>
+]]></expectedresults>
+	<execution_type><![CDATA[2]]></execution_type>
+</step>
+</steps>
+<custom_fields>
+			<custom_field>
+			<name><![CDATA[Complexity]]></name>
+			<value><![CDATA[medium]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[StdTcId]]></name>
+			<value><![CDATA[TL1-2]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[RobotFile]]></name>
+			<value><![CDATA[https://gitlabe2.ext.net.nokia.com/SROS/sats-tests/-/blob/master/tests/SATS-1%20CPU%20Utilization/sats_1_cpu_utilization.robot]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[cbx]]></name>
+			<value><![CDATA[]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[inputcfield]]></name>
+			<value><![CDATA[custom field value tc 1]]></value>
+			</custom_field>
+		</custom_fields>
+</testcase>
+
+<testcase internalid="22" name="Test case TL 4">
+	<node_order><![CDATA[1000]]></node_order>
+	<externalid><![CDATA[5]]></externalid>
+	<fullexternalid><![CDATA[TL1-5]]></fullexternalid>
+	<version><![CDATA[2]]></version>
+	<summary><![CDATA[<p>Test case TL 4 -v2 Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test <strong>case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4 -v2</strong></p>
+]]></summary>
+	<preconditions><![CDATA[<p>Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4</p>
+]]></preconditions>
+	<execution_type><![CDATA[1]]></execution_type>
+	<importance><![CDATA[1]]></importance>
+	<estimated_exec_duration></estimated_exec_duration>
+	<status>4</status>
+	<is_open>1</is_open>
+	<active>1</active>
+
+<custom_fields>
+			<custom_field>
+			<name><![CDATA[Complexity]]></name>
+			<value><![CDATA[medium]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[StdTcId]]></name>
+			<value><![CDATA[TL1-1]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[RobotFile]]></name>
+			<value><![CDATA[]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[cbx]]></name>
+			<value><![CDATA[3]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[inputcfield]]></name>
+			<value><![CDATA[abcfdsfds]]></value>
+			</custom_field>
+		</custom_fields>
+</testcase>
+
+<testcase internalid="8" name="Test case TL 2">
+	<node_order><![CDATA[1001]]></node_order>
+	<externalid><![CDATA[2]]></externalid>
+	<fullexternalid><![CDATA[TL1-2]]></fullexternalid>
+	<version><![CDATA[1]]></version>
+	<summary><![CDATA[<p>Test case TL 2</p>
+]]></summary>
+	<preconditions><![CDATA[<p>Preconditions TL 2</p>
+]]></preconditions>
+	<execution_type><![CDATA[1]]></execution_type>
+	<importance><![CDATA[1]]></importance>
+	<estimated_exec_duration>1.30</estimated_exec_duration>
+	<status>3</status>
+	<is_open>1</is_open>
+	<active>1</active>
+<steps>
+<step>
+	<step_number><![CDATA[1]]></step_number>
+	<actions><![CDATA[<p>step TL 1</p>
+]]></actions>
+	<expectedresults><![CDATA[<p>result TL 1</p>
+]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[2]]></step_number>
+	<actions><![CDATA[<p>step TL 2</p>
+]]></actions>
+	<expectedresults><![CDATA[<p>result TL 2</p>
+]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+</steps>
+<custom_fields>
+			<custom_field>
+			<name><![CDATA[Complexity]]></name>
+			<value><![CDATA[low]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[StdTcId]]></name>
+			<value><![CDATA[TL1-3]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[RobotFile]]></name>
+			<value><![CDATA[https://gitlabe2.ext.net.nokia.com/SROS/sats-tests/-/blob/master/tests/SATS-1%20CPU%20Utilization/sats_1_cpu_utilization.robot]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[cbx]]></name>
+			<value><![CDATA[]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[inputcfield]]></name>
+			<value><![CDATA[cfield 2]]></value>
+			</custom_field>
+		</custom_fields>
+</testcase>
+
+<testcase internalid="16" name="Test case TL 3">
+	<node_order><![CDATA[1002]]></node_order>
+	<externalid><![CDATA[3]]></externalid>
+	<fullexternalid><![CDATA[TL1-3]]></fullexternalid>
+	<version><![CDATA[2]]></version>
+	<summary><![CDATA[<p>Test case TL 3</p>
+]]></summary>
+	<preconditions><![CDATA[<p>Test case TL 3</p>
+]]></preconditions>
+	<execution_type><![CDATA[1]]></execution_type>
+	<importance><![CDATA[2]]></importance>
+	<estimated_exec_duration></estimated_exec_duration>
+	<status>1</status>
+	<is_open>1</is_open>
+	<active>1</active>
+<steps>
+<step>
+	<step_number><![CDATA[1]]></step_number>
+	<actions><![CDATA[<p>step 1</p>
+]]></actions>
+	<expectedresults><![CDATA[<p>result 1</p>
+]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[2]]></step_number>
+	<actions><![CDATA[<p>step 2</p>
+]]></actions>
+	<expectedresults><![CDATA[<p>result 2</p>
+]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[3]]></step_number>
+	<actions><![CDATA[<p>step 3</p>
+]]></actions>
+	<expectedresults><![CDATA[<p>result 3</p>
+]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+</steps>
+<custom_fields>
+			<custom_field>
+			<name><![CDATA[Complexity]]></name>
+			<value><![CDATA[medium]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[StdTcId]]></name>
+			<value><![CDATA[TL1-1]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[RobotFile]]></name>
+			<value><![CDATA[https://gitlabe2.ext.net.nokia.com/SROS/sats-tests/-/blob/master/tests/SATS-1%20CPU%20Utilization/sats_1_cpu_utilization.robot]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[cbx]]></name>
+			<value><![CDATA[2]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[inputcfield]]></name>
+			<value><![CDATA[aaa]]></value>
+			</custom_field>
+		</custom_fields>
+</testcase>
+</testsuite><testsuite id="18" name="suite 2" >
+<node_order><![CDATA[2]]></node_order>
+<details><![CDATA[<p>suite 2</p>
+]]></details> 
+
+<testcase internalid="19" name="Test case TL 4">
+	<node_order><![CDATA[1000]]></node_order>
+	<externalid><![CDATA[4]]></externalid>
+	<fullexternalid><![CDATA[TL1-4]]></fullexternalid>
+	<version><![CDATA[2]]></version>
+	<summary><![CDATA[<p>Test case TL 4 -v2 Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test <strong>case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4 -v2</strong></p>
+]]></summary>
+	<preconditions><![CDATA[<p>Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4</p>
+]]></preconditions>
+	<execution_type><![CDATA[1]]></execution_type>
+	<importance><![CDATA[1]]></importance>
+	<estimated_exec_duration></estimated_exec_duration>
+	<status>4</status>
+	<is_open>1</is_open>
+	<active>1</active>
+<steps>
+<step>
+	<step_number><![CDATA[1]]></step_number>
+	<actions><![CDATA[<p>step 1</p>
+]]></actions>
+	<expectedresults><![CDATA[<p>result 1</p>
+]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+
+<step>
+	<step_number><![CDATA[2]]></step_number>
+	<actions><![CDATA[<p>step 2</p>
+]]></actions>
+	<expectedresults><![CDATA[<p>result 2</p>
+]]></expectedresults>
+	<execution_type><![CDATA[1]]></execution_type>
+</step>
+</steps>
+<custom_fields>
+			<custom_field>
+			<name><![CDATA[Complexity]]></name>
+			<value><![CDATA[medium]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[StdTcId]]></name>
+			<value><![CDATA[TL1-1]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[RobotFile]]></name>
+			<value><![CDATA[]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[cbx]]></name>
+			<value><![CDATA[3]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[inputcfield]]></name>
+			<value><![CDATA[abcfdsfds]]></value>
+			</custom_field>
+		</custom_fields>
+</testcase>
+
+<testcase internalid="25" name="Test case TL 5">
+	<node_order><![CDATA[1001]]></node_order>
+	<externalid><![CDATA[6]]></externalid>
+	<fullexternalid><![CDATA[TL1-6]]></fullexternalid>
+	<version><![CDATA[1]]></version>
+	<summary><![CDATA[<p>Test case TL 4 -v2 Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test <strong>case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4Test case TL 4 -v2</strong></p>
+]]></summary>
+	<preconditions><![CDATA[<p>Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4Preconditions TL 4</p>
+]]></preconditions>
+	<execution_type><![CDATA[1]]></execution_type>
+	<importance><![CDATA[1]]></importance>
+	<estimated_exec_duration></estimated_exec_duration>
+	<status>4</status>
+	<is_open>1</is_open>
+	<active>1</active>
+
+<custom_fields>
+			<custom_field>
+			<name><![CDATA[Complexity]]></name>
+			<value><![CDATA[medium]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[StdTcId]]></name>
+			<value><![CDATA[TL1-1]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[RobotFile]]></name>
+			<value><![CDATA[]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[cbx]]></name>
+			<value><![CDATA[3]]></value>
+			</custom_field>
+			<custom_field>
+			<name><![CDATA[inputcfield]]></name>
+			<value><![CDATA[abcfdsfds]]></value>
+			</custom_field>
+		</custom_fields>
+</testcase>
+</testsuite></testsuite>
